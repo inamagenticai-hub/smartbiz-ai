@@ -1,0 +1,2 @@
+Model,MAE,RMSE,MAPE_%,WAPE_%,R2,Bias
+Linear Regression,12.293,19.219,41.977,32.562,0.643,-0.334
