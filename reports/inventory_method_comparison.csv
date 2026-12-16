@@ -1,0 +1,51 @@
+Product_Name,Category,Product_ID,Avg_Daily_Demand_Avg,Status_Avg,Recommended_Order_Qty_Avg,Order_Cost_Avg,Avg_Daily_Demand_ML,Status_ML,Recommended_Order_Qty_ML,Order_Cost_ML,Demand_ML_vs_Avg_%
+Basmati Rice 5kg,Grocery,P001,62.14,Critical,1323,1082015.55,44.08,Critical,980,801493.0,-29.1
+Wheat Flour 10kg,Grocery,P002,49.43,Critical,930,291899.1,48.71,Critical,917,287818.79,-1.5
+Cooking Oil 3L,Grocery,P003,59.36,Critical,1153,571761.17,55.39,Critical,1073,532089.97,-6.7
+Sugar 1kg,Grocery,P004,57.11,Critical,1009,1767687.28,68.9,Critical,1209,2118071.28,20.6
+Red Lentils 1kg,Grocery,P005,64.43,OK,0,0.0,68.31,OK,0,0.0,6.0
+Black Tea 430g,Grocery,P006,51.39,Stockout,861,265317.15,51.27,Stockout,859,264700.85,-0.2
+Salt 800g,Grocery,P007,61.61,OK,0,0.0,68.55,OK,0,0.0,11.3
+Chickpeas 1kg,Grocery,P008,23.29,Stockout,497,216960.38,26.8,Stockout,564,246208.56,15.1
+Spaghetti Pasta 500g,Grocery,P009,30.89,OK,0,0.0,32.72,OK,0,0.0,5.9
+Tomato Ketchup 800g,Grocery,P010,45.04,OK,0,0.0,46.94,OK,0,0.0,4.2
+Mineral Water 1.5L,Beverages,P011,80.75,Critical,1255,189103.4,62.56,Reorder now,892,134406.56,-22.5
+Cola Drink 1.5L,Beverages,P012,55.43,Critical,1192,238662.24,69.88,Critical,1481,296525.82,26.1
+Orange Juice 1L,Beverages,P013,62.86,OK,0,0.0,73.48,OK,0,0.0,16.9
+Energy Drink 250ml,Beverages,P014,49.64,OK,0,0.0,45.07,OK,0,0.0,-9.2
+Green Tea Pack,Beverages,P015,67.21,Reorder now,1021,310047.07,84.28,Reorder now,1345,408436.15,25.4
+Mango Juice 1L,Beverages,P016,41.75,Critical,949,175137.95,41.02,Critical,929,171446.95,-1.7
+Lemon Soda 1.5L,Beverages,P017,35.07,OK,0,0.0,40.05,OK,0,0.0,14.2
+Iced Coffee Can,Beverages,P018,49.21,OK,0,0.0,50.45,OK,0,0.0,2.5
+Milk 1L,Beverages,P019,38.82,Critical,707,59585.96,35.31,Critical,620,52253.6,-9.0
+Sports Drink 500ml,Beverages,P020,28.71,OK,0,0.0,32.37,OK,0,0.0,12.7
+Paracetamol 500mg Strip,Pharmacy,P021,50.86,Stockout,1056,376168.32,45.25,Stockout,950,338409.0,-11.0
+Cough Syrup 120ml,Pharmacy,P022,13.46,OK,0,0.0,13.15,OK,0,0.0,-2.3
+Vitamin C Tablets,Pharmacy,P023,15.86,Stockout,334,167033.4,17.3,Stockout,360,180036.0,9.1
+Antiseptic Liquid 250ml,Pharmacy,P024,12.89,Critical,260,46755.8,14.8,Critical,306,55027.98,14.8
+Bandage Roll,Pharmacy,P025,28.25,Stockout,690,437901.6,31.41,Stockout,760,482326.4,11.2
+Hand Sanitizer 500ml,Pharmacy,P026,76.0,OK,0,0.0,63.76,OK,0,0.0,-16.1
+ORS Sachets,Pharmacy,P027,32.21,Critical,668,157420.88,38.96,Critical,796,187585.36,21.0
+Digital Thermometer,Pharmacy,P028,20.82,OK,0,0.0,20.62,OK,0,0.0,-1.0
+Antacid Tablets,Pharmacy,P029,26.0,Critical,520,336362.0,26.15,Critical,523,338302.55,0.6
+Pain Relief Gel,Pharmacy,P030,19.79,OK,0,0.0,20.5,OK,0,0.0,3.6
+Dishwashing Liquid 750ml,Household,P031,20.07,OK,0,0.0,19.5,OK,0,0.0,-2.8
+Laundry Detergent 2kg,Household,P032,21.54,Stockout,647,699736.97,21.17,Stockout,637,688921.87,-1.7
+Floor Cleaner 1L,Household,P033,10.32,Stockout,304,337117.76,10.06,Stockout,296,328246.24,-2.5
+Toilet Cleaner 500ml,Household,P034,27.86,OK,0,0.0,25.91,Overstock,0,0.0,-7.0
+Tissue Box 200 Pulls,Household,P035,30.89,OK,0,0.0,32.92,OK,0,0.0,6.6
+Garbage Bags Roll,Household,P036,27.11,OK,0,0.0,24.11,OK,0,0.0,-11.1
+Kitchen Towel Roll,Household,P037,10.14,Critical,219,80510.97,13.87,Critical,297,109186.11,36.8
+Glass Cleaner 500ml,Household,P038,38.54,Stockout,1172,257629.04,41.64,Stockout,1259,276753.38,8.0
+Sponge Scrub Pack,Household,P039,12.71,OK,0,0.0,13.28,OK,0,0.0,4.5
+Air Freshener 300ml,Household,P040,20.79,Critical,533,435349.07,23.14,Critical,599,489257.21,11.3
+Shampoo 400ml,Personal Care,P041,20.04,Critical,446,103690.54,20.12,Critical,448,104155.52,0.4
+Toothpaste 150g,Personal Care,P042,22.0,Critical,496,223705.92,19.16,Critical,431,194389.62,-12.9
+Toothbrush Medium,Personal Care,P043,64.75,OK,0,0.0,52.08,OK,0,0.0,-19.6
+Hand Wash 500ml,Personal Care,P044,31.46,Critical,630,316789.2,32.34,Critical,654,328857.36,2.8
+Body Lotion 400ml,Personal Care,P045,28.46,Critical,576,106888.32,32.19,Critical,658,122105.06,13.1
+Face Wash 100ml,Personal Care,P046,35.5,Critical,728,305607.12,39.36,Critical,832,349265.28,10.9
+Deodorant Spray 150ml,Personal Care,P047,30.68,Critical,910,489698.3,15.82,Critical,509,273908.17,-48.4
+Hair Oil 200ml,Personal Care,P048,12.21,Critical,281,200032.66,14.92,Critical,340,242032.4,22.2
+Shaving Foam 200g,Personal Care,P049,21.46,Critical,443,268493.44,20.53,Critical,419,253947.52,-4.3
+Sunscreen SPF50 100ml,Personal Care,P050,43.89,OK,0,0.0,41.35,OK,0,0.0,-5.8
