@@ -1,0 +1,1501 @@
+Date,Product_ID,Product_Name,Category,Forecast_Units
+2026-01-01,P025,Bandage Roll,Pharmacy,11.904844
+2026-01-01,P048,Hair Oil 200ml,Personal Care,14.313008
+2026-01-01,P021,Paracetamol 500mg Strip,Pharmacy,24.216782
+2026-01-01,P020,Sports Drink 500ml,Beverages,28.244528
+2026-01-01,P019,Milk 1L,Beverages,37.676003
+2026-01-01,P018,Iced Coffee Can,Beverages,50.332985
+2026-01-01,P017,Lemon Soda 1.5L,Beverages,35.546993
+2026-01-01,P016,Mango Juice 1L,Beverages,37.01294
+2026-01-01,P015,Green Tea Pack,Beverages,88.646774
+2026-01-01,P014,Energy Drink 250ml,Beverages,41.126293
+2026-01-01,P013,Orange Juice 1L,Beverages,64.366066
+2026-01-01,P012,Cola Drink 1.5L,Beverages,75.96253
+2026-01-01,P011,Mineral Water 1.5L,Beverages,75.490555
+2026-01-01,P010,Tomato Ketchup 800g,Grocery,44.48962
+2026-01-01,P009,Spaghetti Pasta 500g,Grocery,29.359468
+2026-01-01,P008,Chickpeas 1kg,Grocery,10.94688
+2026-01-01,P007,Salt 800g,Grocery,59.605114
+2026-01-01,P006,Black Tea 430g,Grocery,21.918835
+2026-01-01,P005,Red Lentils 1kg,Grocery,60.893364
+2026-01-01,P004,Sugar 1kg,Grocery,58.062145
+2026-01-01,P003,Cooking Oil 3L,Grocery,48.199287
+2026-01-01,P002,Wheat Flour 10kg,Grocery,32.46916
+2026-01-01,P001,Basmati Rice 5kg,Grocery,32.658665
+2026-01-01,P022,Cough Syrup 120ml,Pharmacy,12.313045
+2026-01-01,P049,Shaving Foam 200g,Personal Care,20.23693
+2026-01-01,P023,Vitamin C Tablets,Pharmacy,18.78853
+2026-01-01,P026,Hand Sanitizer 500ml,Pharmacy,69.43313
+2026-01-01,P047,Deodorant Spray 150ml,Personal Care,35.228638
+2026-01-01,P046,Face Wash 100ml,Personal Care,39.04671
+2026-01-01,P045,Body Lotion 400ml,Personal Care,28.694622
+2026-01-01,P044,Hand Wash 500ml,Personal Care,30.853193
+2026-01-01,P043,Toothbrush Medium,Personal Care,53.904648
+2026-01-01,P042,Toothpaste 150g,Personal Care,20.761179
+2026-01-01,P041,Shampoo 400ml,Personal Care,19.771698
+2026-01-01,P040,Air Freshener 300ml,Household,20.804382
+2026-01-01,P039,Sponge Scrub Pack,Household,12.233254
+2026-01-01,P038,Glass Cleaner 500ml,Household,15.855764
+2026-01-01,P037,Kitchen Towel Roll,Household,14.42321
+2026-01-01,P036,Garbage Bags Roll,Household,24.370281
+2026-01-01,P035,Tissue Box 200 Pulls,Household,31.56364
+2026-01-01,P034,Toilet Cleaner 500ml,Household,24.68575
+2026-01-01,P033,Floor Cleaner 1L,Household,5.6877146
+2026-01-01,P032,Laundry Detergent 2kg,Household,14.497821
+2026-01-01,P031,Dishwashing Liquid 750ml,Household,18.78745
+2026-01-01,P030,Pain Relief Gel,Pharmacy,20.614468
+2026-01-01,P029,Antacid Tablets,Pharmacy,20.296404
+2026-01-01,P028,Digital Thermometer,Pharmacy,20.838879
+2026-01-01,P027,ORS Sachets,Pharmacy,31.12904
+2026-01-01,P024,Antiseptic Liquid 250ml,Pharmacy,15.253121
+2026-01-01,P050,Sunscreen SPF50 100ml,Personal Care,37.494396
+2026-01-02,P040,Air Freshener 300ml,Household,24.265133
+2026-01-02,P041,Shampoo 400ml,Personal Care,22.564182
+2026-01-02,P042,Toothpaste 150g,Personal Care,23.59402
+2026-01-02,P043,Toothbrush Medium,Personal Care,57.191692
+2026-01-02,P047,Deodorant Spray 150ml,Personal Care,16.07077
+2026-01-02,P045,Body Lotion 400ml,Personal Care,35.948135
+2026-01-02,P046,Face Wash 100ml,Personal Care,45.311787
+2026-01-02,P026,Hand Sanitizer 500ml,Pharmacy,69.714485
+2026-01-02,P039,Sponge Scrub Pack,Household,14.319689
+2026-01-02,P044,Hand Wash 500ml,Personal Care,35.27797
+2026-01-02,P038,Glass Cleaner 500ml,Household,45.11529
+2026-01-02,P028,Digital Thermometer,Pharmacy,23.620926
+2026-01-02,P036,Garbage Bags Roll,Household,28.24592
+2026-01-02,P035,Tissue Box 200 Pulls,Household,36.655945
+2026-01-02,P034,Toilet Cleaner 500ml,Household,28.814451
+2026-01-02,P033,Floor Cleaner 1L,Household,11.165141
+2026-01-02,P032,Laundry Detergent 2kg,Household,24.914152
+2026-01-02,P031,Dishwashing Liquid 750ml,Household,21.419107
+2026-01-02,P030,Pain Relief Gel,Pharmacy,24.017134
+2026-01-02,P029,Antacid Tablets,Pharmacy,29.43986
+2026-01-02,P023,Vitamin C Tablets,Pharmacy,23.962013
+2026-01-02,P027,ORS Sachets,Pharmacy,41.016834
+2026-01-02,P037,Kitchen Towel Roll,Household,15.771548
+2026-01-02,P049,Shaving Foam 200g,Personal Care,22.989304
+2026-01-02,P048,Hair Oil 200ml,Personal Care,15.505388
+2026-01-02,P001,Basmati Rice 5kg,Grocery,40.67663
+2026-01-02,P024,Antiseptic Liquid 250ml,Pharmacy,17.035595
+2026-01-02,P025,Bandage Roll,Pharmacy,33.84452
+2026-01-02,P021,Paracetamol 500mg Strip,Pharmacy,52.65571
+2026-01-02,P020,Sports Drink 500ml,Beverages,33.517704
+2026-01-02,P019,Milk 1L,Beverages,43.66188
+2026-01-02,P018,Iced Coffee Can,Beverages,54.592163
+2026-01-02,P017,Lemon Soda 1.5L,Beverages,42.265175
+2026-01-02,P016,Mango Juice 1L,Beverages,43.387337
+2026-01-02,P015,Green Tea Pack,Beverages,103.565125
+2026-01-02,P014,Energy Drink 250ml,Beverages,47.592648
+2026-01-02,P022,Cough Syrup 120ml,Pharmacy,14.287598
+2026-01-02,P013,Orange Juice 1L,Beverages,75.20804
+2026-01-02,P011,Mineral Water 1.5L,Beverages,78.974266
+2026-01-02,P010,Tomato Ketchup 800g,Grocery,51.64868
+2026-01-02,P009,Spaghetti Pasta 500g,Grocery,34.916355
+2026-01-02,P008,Chickpeas 1kg,Grocery,30.125599
+2026-01-02,P007,Salt 800g,Grocery,71.118
+2026-01-02,P006,Black Tea 430g,Grocery,52.21644
+2026-01-02,P005,Red Lentils 1kg,Grocery,78.70772
+2026-01-02,P004,Sugar 1kg,Grocery,73.75412
+2026-01-02,P003,Cooking Oil 3L,Grocery,60.817684
+2026-01-02,P002,Wheat Flour 10kg,Grocery,54.05047
+2026-01-02,P012,Cola Drink 1.5L,Beverages,78.83753
+2026-01-02,P050,Sunscreen SPF50 100ml,Personal Care,44.052204
+2026-01-03,P015,Green Tea Pack,Beverages,106.84112
+2026-01-03,P016,Mango Juice 1L,Beverages,47.720825
+2026-01-03,P017,Lemon Soda 1.5L,Beverages,46.439007
+2026-01-03,P018,Iced Coffee Can,Beverages,59.843338
+2026-01-03,P024,Antiseptic Liquid 250ml,Pharmacy,18.431551
+2026-01-03,P020,Sports Drink 500ml,Beverages,37.231735
+2026-01-03,P021,Paracetamol 500mg Strip,Pharmacy,60.439022
+2026-01-03,P025,Bandage Roll,Pharmacy,38.782883
+2026-01-03,P019,Milk 1L,Beverages,45.805317
+2026-01-03,P014,Energy Drink 250ml,Beverages,53.11212
+2026-01-03,P002,Wheat Flour 10kg,Grocery,60.26871
+2026-01-03,P013,Orange Juice 1L,Beverages,80.00088
+2026-01-03,P011,Mineral Water 1.5L,Beverages,84.24696
+2026-01-03,P010,Tomato Ketchup 800g,Grocery,56.788742
+2026-01-03,P009,Spaghetti Pasta 500g,Grocery,36.44974
+2026-01-03,P008,Chickpeas 1kg,Grocery,32.81126
+2026-01-03,P007,Salt 800g,Grocery,78.5513
+2026-01-03,P006,Black Tea 430g,Grocery,58.44578
+2026-01-03,P005,Red Lentils 1kg,Grocery,80.55251
+2026-01-03,P004,Sugar 1kg,Grocery,83.74239
+2026-01-03,P003,Cooking Oil 3L,Grocery,65.72492
+2026-01-03,P001,Basmati Rice 5kg,Grocery,48.487114
+2026-01-03,P022,Cough Syrup 120ml,Pharmacy,15.433707
+2026-01-03,P048,Hair Oil 200ml,Personal Care,16.446363
+2026-01-03,P036,Garbage Bags Roll,Household,30.974148
+2026-01-03,P037,Kitchen Towel Roll,Household,16.42881
+2026-01-03,P012,Cola Drink 1.5L,Beverages,82.83314
+2026-01-03,P040,Air Freshener 300ml,Household,25.950472
+2026-01-03,P041,Shampoo 400ml,Personal Care,24.211048
+2026-01-03,P042,Toothpaste 150g,Personal Care,23.388971
+2026-01-03,P043,Toothbrush Medium,Personal Care,60.923016
+2026-01-03,P047,Deodorant Spray 150ml,Personal Care,14.067709
+2026-01-03,P045,Body Lotion 400ml,Personal Care,38.292812
+2026-01-03,P046,Face Wash 100ml,Personal Care,48.36602
+2026-01-03,P026,Hand Sanitizer 500ml,Pharmacy,66.46768
+2026-01-03,P039,Sponge Scrub Pack,Household,15.79457
+2026-01-03,P049,Shaving Foam 200g,Personal Care,24.57257
+2026-01-03,P044,Hand Wash 500ml,Personal Care,38.16908
+2026-01-03,P028,Digital Thermometer,Pharmacy,25.31348
+2026-01-03,P035,Tissue Box 200 Pulls,Household,38.91024
+2026-01-03,P034,Toilet Cleaner 500ml,Household,31.452883
+2026-01-03,P033,Floor Cleaner 1L,Household,12.086859
+2026-01-03,P032,Laundry Detergent 2kg,Household,27.545609
+2026-01-03,P031,Dishwashing Liquid 750ml,Household,23.46721
+2026-01-03,P030,Pain Relief Gel,Pharmacy,24.860163
+2026-01-03,P029,Antacid Tablets,Pharmacy,31.702873
+2026-01-03,P023,Vitamin C Tablets,Pharmacy,25.523752
+2026-01-03,P027,ORS Sachets,Pharmacy,43.67066
+2026-01-03,P038,Glass Cleaner 500ml,Household,50.052998
+2026-01-03,P050,Sunscreen SPF50 100ml,Personal Care,47.04745
+2026-01-04,P026,Hand Sanitizer 500ml,Pharmacy,73.51315
+2026-01-04,P046,Face Wash 100ml,Personal Care,42.552135
+2026-01-04,P045,Body Lotion 400ml,Personal Care,37.479202
+2026-01-04,P047,Deodorant Spray 150ml,Personal Care,16.049404
+2026-01-04,P012,Cola Drink 1.5L,Beverages,75.61448
+2026-01-04,P042,Toothpaste 150g,Personal Care,22.423677
+2026-01-04,P041,Shampoo 400ml,Personal Care,23.233591
+2026-01-04,P040,Air Freshener 300ml,Household,26.431503
+2026-01-04,P043,Toothbrush Medium,Personal Care,62.731342
+2026-01-04,P039,Sponge Scrub Pack,Household,15.048329
+2026-01-04,P027,ORS Sachets,Pharmacy,41.79152
+2026-01-04,P044,Hand Wash 500ml,Personal Care,36.277615
+2026-01-04,P028,Digital Thermometer,Pharmacy,25.307596
+2026-01-04,P035,Tissue Box 200 Pulls,Household,35.933674
+2026-01-04,P034,Toilet Cleaner 500ml,Household,30.246866
+2026-01-04,P033,Floor Cleaner 1L,Household,11.853118
+2026-01-04,P032,Laundry Detergent 2kg,Household,25.101368
+2026-01-04,P031,Dishwashing Liquid 750ml,Household,22.427431
+2026-01-04,P030,Pain Relief Gel,Pharmacy,23.865875
+2026-01-04,P029,Antacid Tablets,Pharmacy,30.147951
+2026-01-04,P023,Vitamin C Tablets,Pharmacy,25.204287
+2026-01-04,P037,Kitchen Towel Roll,Household,15.209293
+2026-01-04,P049,Shaving Foam 200g,Personal Care,23.444891
+2026-01-04,P036,Garbage Bags Roll,Household,27.056858
+2026-01-04,P011,Mineral Water 1.5L,Beverages,72.67659
+2026-01-04,P022,Cough Syrup 120ml,Pharmacy,14.782725
+2026-01-04,P038,Glass Cleaner 500ml,Household,47.755276
+2026-01-04,P015,Green Tea Pack,Beverages,103.03458
+2026-01-04,P016,Mango Juice 1L,Beverages,45.11656
+2026-01-04,P017,Lemon Soda 1.5L,Beverages,43.455643
+2026-01-04,P018,Iced Coffee Can,Beverages,59.332462
+2026-01-04,P024,Antiseptic Liquid 250ml,Pharmacy,17.754896
+2026-01-04,P020,Sports Drink 500ml,Beverages,35.350048
+2026-01-04,P021,Paracetamol 500mg Strip,Pharmacy,54.931232
+2026-01-04,P025,Bandage Roll,Pharmacy,35.18999
+2026-01-04,P019,Milk 1L,Beverages,42.202152
+2026-01-04,P048,Hair Oil 200ml,Personal Care,16.316969
+2026-01-04,P014,Energy Drink 250ml,Beverages,49.55253
+2026-01-04,P013,Orange Juice 1L,Beverages,82.16544
+2026-01-04,P010,Tomato Ketchup 800g,Grocery,54.937412
+2026-01-04,P009,Spaghetti Pasta 500g,Grocery,35.82985
+2026-01-04,P008,Chickpeas 1kg,Grocery,31.037441
+2026-01-04,P007,Salt 800g,Grocery,77.103455
+2026-01-04,P006,Black Tea 430g,Grocery,59.327427
+2026-01-04,P005,Red Lentils 1kg,Grocery,75.08227
+2026-01-04,P004,Sugar 1kg,Grocery,74.23602
+2026-01-04,P003,Cooking Oil 3L,Grocery,61.445625
+2026-01-04,P001,Basmati Rice 5kg,Grocery,49.646503
+2026-01-04,P002,Wheat Flour 10kg,Grocery,59.282803
+2026-01-04,P050,Sunscreen SPF50 100ml,Personal Care,47.57427
+2026-01-05,P038,Glass Cleaner 500ml,Household,36.107563
+2026-01-05,P015,Green Tea Pack,Beverages,80.51561
+2026-01-05,P016,Mango Juice 1L,Beverages,35.03749
+2026-01-05,P017,Lemon Soda 1.5L,Beverages,34.28748
+2026-01-05,P018,Iced Coffee Can,Beverages,43.522156
+2026-01-05,P024,Antiseptic Liquid 250ml,Pharmacy,14.175093
+2026-01-05,P020,Sports Drink 500ml,Beverages,27.012745
+2026-01-05,P021,Paracetamol 500mg Strip,Pharmacy,40.11909
+2026-01-05,P025,Bandage Roll,Pharmacy,26.916914
+2026-01-05,P019,Milk 1L,Beverages,31.145163
+2026-01-05,P001,Basmati Rice 5kg,Grocery,45.62266
+2026-01-05,P014,Energy Drink 250ml,Beverages,37.62258
+2026-01-05,P013,Orange Juice 1L,Beverages,61.05834
+2026-01-05,P010,Tomato Ketchup 800g,Grocery,41.405785
+2026-01-05,P009,Spaghetti Pasta 500g,Grocery,28.08905
+2026-01-05,P008,Chickpeas 1kg,Grocery,23.105642
+2026-01-05,P007,Salt 800g,Grocery,57.45182
+2026-01-05,P006,Black Tea 430g,Grocery,45.948627
+2026-01-05,P005,Red Lentils 1kg,Grocery,57.48753
+2026-01-05,P004,Sugar 1kg,Grocery,58.825302
+2026-01-05,P003,Cooking Oil 3L,Grocery,46.67921
+2026-01-05,P022,Cough Syrup 120ml,Pharmacy,11.693049
+2026-01-05,P048,Hair Oil 200ml,Personal Care,12.942974
+2026-01-05,P011,Mineral Water 1.5L,Beverages,53.47835
+2026-01-05,P028,Digital Thermometer,Pharmacy,18.090025
+2026-01-05,P049,Shaving Foam 200g,Personal Care,18.164543
+2026-01-05,P002,Wheat Flour 10kg,Grocery,44.099384
+2026-01-05,P026,Hand Sanitizer 500ml,Pharmacy,55.382843
+2026-01-05,P046,Face Wash 100ml,Personal Care,33.619835
+2026-01-05,P045,Body Lotion 400ml,Personal Care,27.72221
+2026-01-05,P047,Deodorant Spray 150ml,Personal Care,12.730779
+2026-01-05,P012,Cola Drink 1.5L,Beverages,57.261494
+2026-01-05,P042,Toothpaste 150g,Personal Care,16.943165
+2026-01-05,P041,Shampoo 400ml,Personal Care,17.337675
+2026-01-05,P040,Air Freshener 300ml,Household,20.642324
+2026-01-05,P043,Toothbrush Medium,Personal Care,45.449432
+2026-01-05,P036,Garbage Bags Roll,Household,20.171738
+2026-01-05,P039,Sponge Scrub Pack,Household,11.8475485
+2026-01-05,P044,Hand Wash 500ml,Personal Care,27.73735
+2026-01-05,P035,Tissue Box 200 Pulls,Household,28.968687
+2026-01-05,P034,Toilet Cleaner 500ml,Household,22.510185
+2026-01-05,P033,Floor Cleaner 1L,Household,9.604883
+2026-01-05,P032,Laundry Detergent 2kg,Household,19.35546
+2026-01-05,P031,Dishwashing Liquid 750ml,Household,17.278418
+2026-01-05,P030,Pain Relief Gel,Pharmacy,18.313261
+2026-01-05,P029,Antacid Tablets,Pharmacy,22.583385
+2026-01-05,P023,Vitamin C Tablets,Pharmacy,17.884638
+2026-01-05,P037,Kitchen Towel Roll,Household,12.688084
+2026-01-05,P027,ORS Sachets,Pharmacy,32.138496
+2026-01-05,P050,Sunscreen SPF50 100ml,Personal Care,34.28202
+2026-01-06,P040,Air Freshener 300ml,Household,20.488882
+2026-01-06,P041,Shampoo 400ml,Personal Care,17.321892
+2026-01-06,P042,Toothpaste 150g,Personal Care,16.724442
+2026-01-06,P012,Cola Drink 1.5L,Beverages,55.81868
+2026-01-06,P002,Wheat Flour 10kg,Grocery,42.13225
+2026-01-06,P045,Body Lotion 400ml,Personal Care,28.031382
+2026-01-06,P046,Face Wash 100ml,Personal Care,32.97464
+2026-01-06,P026,Hand Sanitizer 500ml,Pharmacy,54.008038
+2026-01-06,P047,Deodorant Spray 150ml,Personal Care,13.531074
+2026-01-06,P043,Toothbrush Medium,Personal Care,42.953506
+2026-01-06,P037,Kitchen Towel Roll,Household,12.755026
+2026-01-06,P039,Sponge Scrub Pack,Household,11.858276
+2026-01-06,P044,Hand Wash 500ml,Personal Care,27.654255
+2026-01-06,P035,Tissue Box 200 Pulls,Household,28.745155
+2026-01-06,P034,Toilet Cleaner 500ml,Household,22.53097
+2026-01-06,P033,Floor Cleaner 1L,Household,9.390284
+2026-01-06,P032,Laundry Detergent 2kg,Household,19.111366
+2026-01-06,P031,Dishwashing Liquid 750ml,Household,17.081491
+2026-01-06,P030,Pain Relief Gel,Pharmacy,17.55269
+2026-01-06,P029,Antacid Tablets,Pharmacy,22.80342
+2026-01-06,P023,Vitamin C Tablets,Pharmacy,16.315767
+2026-01-06,P049,Shaving Foam 200g,Personal Care,17.643225
+2026-01-06,P036,Garbage Bags Roll,Household,20.992128
+2026-01-06,P028,Digital Thermometer,Pharmacy,17.713667
+2026-01-06,P013,Orange Juice 1L,Beverages,61.3319
+2026-01-06,P048,Hair Oil 200ml,Personal Care,12.861094
+2026-01-06,P027,ORS Sachets,Pharmacy,31.470442
+2026-01-06,P038,Glass Cleaner 500ml,Household,35.519012
+2026-01-06,P015,Green Tea Pack,Beverages,77.287315
+2026-01-06,P016,Mango Juice 1L,Beverages,34.74012
+2026-01-06,P017,Lemon Soda 1.5L,Beverages,33.10333
+2026-01-06,P018,Iced Coffee Can,Beverages,42.012863
+2026-01-06,P024,Antiseptic Liquid 250ml,Pharmacy,14.648146
+2026-01-06,P020,Sports Drink 500ml,Beverages,27.740055
+2026-01-06,P021,Paracetamol 500mg Strip,Pharmacy,40.462826
+2026-01-06,P025,Bandage Roll,Pharmacy,27.534426
+2026-01-06,P011,Mineral Water 1.5L,Beverages,52.922783
+2026-01-06,P019,Milk 1L,Beverages,30.75357
+2026-01-06,P014,Energy Drink 250ml,Beverages,37.459274
+2026-01-06,P010,Tomato Ketchup 800g,Grocery,41.01512
+2026-01-06,P009,Spaghetti Pasta 500g,Grocery,27.736597
+2026-01-06,P008,Chickpeas 1kg,Grocery,22.80139
+2026-01-06,P007,Salt 800g,Grocery,57.405296
+2026-01-06,P006,Black Tea 430g,Grocery,44.44332
+2026-01-06,P005,Red Lentils 1kg,Grocery,57.34259
+2026-01-06,P004,Sugar 1kg,Grocery,57.640446
+2026-01-06,P003,Cooking Oil 3L,Grocery,44.66659
+2026-01-06,P022,Cough Syrup 120ml,Pharmacy,11.773094
+2026-01-06,P001,Basmati Rice 5kg,Grocery,45.697548
+2026-01-06,P050,Sunscreen SPF50 100ml,Personal Care,34.3052
+2026-01-07,P027,ORS Sachets,Pharmacy,35.067818
+2026-01-07,P038,Glass Cleaner 500ml,Household,37.705494
+2026-01-07,P015,Green Tea Pack,Beverages,83.116104
+2026-01-07,P016,Mango Juice 1L,Beverages,34.801273
+2026-01-07,P017,Lemon Soda 1.5L,Beverages,34.489517
+2026-01-07,P018,Iced Coffee Can,Beverages,44.09254
+2026-01-07,P024,Antiseptic Liquid 250ml,Pharmacy,13.477962
+2026-01-07,P020,Sports Drink 500ml,Beverages,28.924572
+2026-01-07,P021,Paracetamol 500mg Strip,Pharmacy,43.566414
+2026-01-07,P025,Bandage Roll,Pharmacy,29.070864
+2026-01-07,P022,Cough Syrup 120ml,Pharmacy,12.21803
+2026-01-07,P019,Milk 1L,Beverages,32.32794
+2026-01-07,P014,Energy Drink 250ml,Beverages,38.10367
+2026-01-07,P010,Tomato Ketchup 800g,Grocery,43.07619
+2026-01-07,P009,Spaghetti Pasta 500g,Grocery,29.239164
+2026-01-07,P008,Chickpeas 1kg,Grocery,22.968233
+2026-01-07,P007,Salt 800g,Grocery,60.516598
+2026-01-07,P006,Black Tea 430g,Grocery,46.391487
+2026-01-07,P005,Red Lentils 1kg,Grocery,61.765144
+2026-01-07,P004,Sugar 1kg,Grocery,59.728394
+2026-01-07,P003,Cooking Oil 3L,Grocery,46.373573
+2026-01-07,P048,Hair Oil 200ml,Personal Care,12.997043
+2026-01-07,P011,Mineral Water 1.5L,Beverages,55.55548
+2026-01-07,P013,Orange Juice 1L,Beverages,66.41493
+2026-01-07,P044,Hand Wash 500ml,Personal Care,28.225368
+2026-01-07,P036,Garbage Bags Roll,Household,22.058458
+2026-01-07,P001,Basmati Rice 5kg,Grocery,51.76132
+2026-01-07,P040,Air Freshener 300ml,Household,21.255503
+2026-01-07,P041,Shampoo 400ml,Personal Care,17.89671
+2026-01-07,P042,Toothpaste 150g,Personal Care,17.053768
+2026-01-07,P012,Cola Drink 1.5L,Beverages,55.812904
+2026-01-07,P002,Wheat Flour 10kg,Grocery,44.36166
+2026-01-07,P045,Body Lotion 400ml,Personal Care,29.015274
+2026-01-07,P046,Face Wash 100ml,Personal Care,33.62766
+2026-01-07,P026,Hand Sanitizer 500ml,Pharmacy,60.225674
+2026-01-07,P047,Deodorant Spray 150ml,Personal Care,15.008257
+2026-01-07,P028,Digital Thermometer,Pharmacy,18.473297
+2026-01-07,P043,Toothbrush Medium,Personal Care,45.777412
+2026-01-07,P039,Sponge Scrub Pack,Household,12.144035
+2026-01-07,P035,Tissue Box 200 Pulls,Household,29.493877
+2026-01-07,P034,Toilet Cleaner 500ml,Household,23.605341
+2026-01-07,P033,Floor Cleaner 1L,Household,9.660825
+2026-01-07,P032,Laundry Detergent 2kg,Household,19.552362
+2026-01-07,P031,Dishwashing Liquid 750ml,Household,17.092932
+2026-01-07,P030,Pain Relief Gel,Pharmacy,18.714598
+2026-01-07,P029,Antacid Tablets,Pharmacy,25.024994
+2026-01-07,P023,Vitamin C Tablets,Pharmacy,15.260032
+2026-01-07,P049,Shaving Foam 200g,Personal Care,18.506483
+2026-01-07,P037,Kitchen Towel Roll,Household,12.654734
+2026-01-07,P050,Sunscreen SPF50 100ml,Personal Care,36.688442
+2026-01-08,P026,Hand Sanitizer 500ml,Pharmacy,65.56907
+2026-01-08,P046,Face Wash 100ml,Personal Care,36.70986
+2026-01-08,P045,Body Lotion 400ml,Personal Care,30.536158
+2026-01-08,P002,Wheat Flour 10kg,Grocery,45.743034
+2026-01-08,P001,Basmati Rice 5kg,Grocery,45.73417
+2026-01-08,P042,Toothpaste 150g,Personal Care,18.122211
+2026-01-08,P041,Shampoo 400ml,Personal Care,19.125538
+2026-01-08,P040,Air Freshener 300ml,Household,22.854477
+2026-01-08,P012,Cola Drink 1.5L,Beverages,62.428432
+2026-01-08,P047,Deodorant Spray 150ml,Personal Care,16.540398
+2026-01-08,P049,Shaving Foam 200g,Personal Care,19.767555
+2026-01-08,P043,Toothbrush Medium,Personal Care,47.20026
+2026-01-08,P039,Sponge Scrub Pack,Household,12.740307
+2026-01-08,P035,Tissue Box 200 Pulls,Household,31.242805
+2026-01-08,P034,Toilet Cleaner 500ml,Household,24.88349
+2026-01-08,P033,Floor Cleaner 1L,Household,9.538284
+2026-01-08,P032,Laundry Detergent 2kg,Household,20.284164
+2026-01-08,P031,Dishwashing Liquid 750ml,Household,18.410759
+2026-01-08,P030,Pain Relief Gel,Pharmacy,19.329948
+2026-01-08,P029,Antacid Tablets,Pharmacy,24.682354
+2026-01-08,P023,Vitamin C Tablets,Pharmacy,15.096969
+2026-01-08,P036,Garbage Bags Roll,Household,23.352982
+2026-01-08,P028,Digital Thermometer,Pharmacy,19.882671
+2026-01-08,P044,Hand Wash 500ml,Personal Care,30.299044
+2026-01-08,P014,Energy Drink 250ml,Beverages,39.258152
+2026-01-08,P011,Mineral Water 1.5L,Beverages,58.510807
+2026-01-08,P037,Kitchen Towel Roll,Household,13.738454
+2026-01-08,P027,ORS Sachets,Pharmacy,36.052326
+2026-01-08,P038,Glass Cleaner 500ml,Household,38.946747
+2026-01-08,P015,Green Tea Pack,Beverages,89.16597
+2026-01-08,P016,Mango Juice 1L,Beverages,35.81211
+2026-01-08,P017,Lemon Soda 1.5L,Beverages,35.82962
+2026-01-08,P018,Iced Coffee Can,Beverages,47.65836
+2026-01-08,P024,Antiseptic Liquid 250ml,Pharmacy,13.83186
+2026-01-08,P020,Sports Drink 500ml,Beverages,30.742178
+2026-01-08,P021,Paracetamol 500mg Strip,Pharmacy,44.186897
+2026-01-08,P013,Orange Juice 1L,Beverages,65.21824
+2026-01-08,P025,Bandage Roll,Pharmacy,30.279985
+2026-01-08,P019,Milk 1L,Beverages,33.36736
+2026-01-08,P010,Tomato Ketchup 800g,Grocery,44.453835
+2026-01-08,P009,Spaghetti Pasta 500g,Grocery,30.7983
+2026-01-08,P008,Chickpeas 1kg,Grocery,24.58091
+2026-01-08,P007,Salt 800g,Grocery,65.91487
+2026-01-08,P006,Black Tea 430g,Grocery,49.58713
+2026-01-08,P005,Red Lentils 1kg,Grocery,65.01151
+2026-01-08,P004,Sugar 1kg,Grocery,65.20266
+2026-01-08,P003,Cooking Oil 3L,Grocery,49.643936
+2026-01-08,P048,Hair Oil 200ml,Personal Care,13.506362
+2026-01-08,P022,Cough Syrup 120ml,Pharmacy,12.073841
+2026-01-08,P050,Sunscreen SPF50 100ml,Personal Care,37.88277
+2026-01-09,P037,Kitchen Towel Roll,Household,14.741725
+2026-01-09,P027,ORS Sachets,Pharmacy,42.91033
+2026-01-09,P038,Glass Cleaner 500ml,Household,44.81361
+2026-01-09,P015,Green Tea Pack,Beverages,92.012856
+2026-01-09,P016,Mango Juice 1L,Beverages,42.41477
+2026-01-09,P017,Lemon Soda 1.5L,Beverages,42.605015
+2026-01-09,P018,Iced Coffee Can,Beverages,55.06364
+2026-01-09,P024,Antiseptic Liquid 250ml,Pharmacy,14.778063
+2026-01-09,P020,Sports Drink 500ml,Beverages,36.099453
+2026-01-09,P021,Paracetamol 500mg Strip,Pharmacy,50.893547
+2026-01-09,P048,Hair Oil 200ml,Personal Care,15.122795
+2026-01-09,P025,Bandage Roll,Pharmacy,35.757492
+2026-01-09,P019,Milk 1L,Beverages,39.013138
+2026-01-09,P010,Tomato Ketchup 800g,Grocery,50.634686
+2026-01-09,P009,Spaghetti Pasta 500g,Grocery,35.4837
+2026-01-09,P008,Chickpeas 1kg,Grocery,29.828432
+2026-01-09,P007,Salt 800g,Grocery,73.46844
+2026-01-09,P006,Black Tea 430g,Grocery,58.804913
+2026-01-09,P005,Red Lentils 1kg,Grocery,76.137436
+2026-01-09,P004,Sugar 1kg,Grocery,77.19878
+2026-01-09,P003,Cooking Oil 3L,Grocery,57.946865
+2026-01-09,P011,Mineral Water 1.5L,Beverages,67.97345
+2026-01-09,P013,Orange Juice 1L,Beverages,78.5864
+2026-01-09,P014,Energy Drink 250ml,Beverages,46.08521
+2026-01-09,P039,Sponge Scrub Pack,Household,14.249833
+2026-01-09,P028,Digital Thermometer,Pharmacy,22.748589
+2026-01-09,P022,Cough Syrup 120ml,Pharmacy,14.135212
+2026-01-09,P026,Hand Sanitizer 500ml,Pharmacy,70.01131
+2026-01-09,P046,Face Wash 100ml,Personal Care,43.413277
+2026-01-09,P045,Body Lotion 400ml,Personal Care,34.872772
+2026-01-09,P002,Wheat Flour 10kg,Grocery,53.68145
+2026-01-09,P001,Basmati Rice 5kg,Grocery,48.031677
+2026-01-09,P042,Toothpaste 150g,Personal Care,20.979004
+2026-01-09,P041,Shampoo 400ml,Personal Care,22.168982
+2026-01-09,P040,Air Freshener 300ml,Household,26.254665
+2026-01-09,P012,Cola Drink 1.5L,Beverages,78.27211
+2026-01-09,P044,Hand Wash 500ml,Personal Care,35.035194
+2026-01-09,P047,Deodorant Spray 150ml,Personal Care,20.210196
+2026-01-09,P043,Toothbrush Medium,Personal Care,55.115913
+2026-01-09,P035,Tissue Box 200 Pulls,Household,35.54196
+2026-01-09,P034,Toilet Cleaner 500ml,Household,28.533354
+2026-01-09,P033,Floor Cleaner 1L,Household,10.74233
+2026-01-09,P032,Laundry Detergent 2kg,Household,23.162216
+2026-01-09,P031,Dishwashing Liquid 750ml,Household,21.266264
+2026-01-09,P030,Pain Relief Gel,Pharmacy,22.57001
+2026-01-09,P029,Antacid Tablets,Pharmacy,28.588327
+2026-01-09,P023,Vitamin C Tablets,Pharmacy,17.210087
+2026-01-09,P036,Garbage Bags Roll,Household,27.089577
+2026-01-09,P049,Shaving Foam 200g,Personal Care,22.557377
+2026-01-09,P050,Sunscreen SPF50 100ml,Personal Care,43.9037
+2026-01-10,P040,Air Freshener 300ml,Household,27.639708
+2026-01-10,P041,Shampoo 400ml,Personal Care,24.305796
+2026-01-10,P042,Toothpaste 150g,Personal Care,23.120466
+2026-01-10,P001,Basmati Rice 5kg,Grocery,51.12241
+2026-01-10,P022,Cough Syrup 120ml,Pharmacy,15.141718
+2026-01-10,P045,Body Lotion 400ml,Personal Care,37.974323
+2026-01-10,P046,Face Wash 100ml,Personal Care,45.932713
+2026-01-10,P026,Hand Sanitizer 500ml,Pharmacy,73.4338
+2026-01-10,P002,Wheat Flour 10kg,Grocery,60.68709
+2026-01-10,P012,Cola Drink 1.5L,Beverages,88.8883
+2026-01-10,P036,Garbage Bags Roll,Household,29.14348
+2026-01-10,P047,Deodorant Spray 150ml,Personal Care,18.656172
+2026-01-10,P043,Toothbrush Medium,Personal Care,63.18965
+2026-01-10,P035,Tissue Box 200 Pulls,Household,37.176556
+2026-01-10,P034,Toilet Cleaner 500ml,Household,30.71351
+2026-01-10,P033,Floor Cleaner 1L,Household,11.592094
+2026-01-10,P032,Laundry Detergent 2kg,Household,25.512108
+2026-01-10,P031,Dishwashing Liquid 750ml,Household,23.386229
+2026-01-10,P030,Pain Relief Gel,Pharmacy,25.121885
+2026-01-10,P029,Antacid Tablets,Pharmacy,30.693432
+2026-01-10,P023,Vitamin C Tablets,Pharmacy,17.769426
+2026-01-10,P028,Digital Thermometer,Pharmacy,24.807112
+2026-01-10,P044,Hand Wash 500ml,Personal Care,38.64235
+2026-01-10,P039,Sponge Scrub Pack,Household,15.637464
+2026-01-10,P019,Milk 1L,Beverages,42.787148
+2026-01-10,P013,Orange Juice 1L,Beverages,87.191284
+2026-01-10,P049,Shaving Foam 200g,Personal Care,24.657679
+2026-01-10,P037,Kitchen Towel Roll,Household,15.881177
+2026-01-10,P027,ORS Sachets,Pharmacy,47.167717
+2026-01-10,P038,Glass Cleaner 500ml,Household,49.462856
+2026-01-10,P015,Green Tea Pack,Beverages,98.47519
+2026-01-10,P016,Mango Juice 1L,Beverages,48.175644
+2026-01-10,P017,Lemon Soda 1.5L,Beverages,46.511295
+2026-01-10,P018,Iced Coffee Can,Beverages,58.515186
+2026-01-10,P024,Antiseptic Liquid 250ml,Pharmacy,15.778209
+2026-01-10,P020,Sports Drink 500ml,Beverages,38.618084
+2026-01-10,P014,Energy Drink 250ml,Beverages,52.85575
+2026-01-10,P021,Paracetamol 500mg Strip,Pharmacy,53.057625
+2026-01-10,P025,Bandage Roll,Pharmacy,38.044643
+2026-01-10,P010,Tomato Ketchup 800g,Grocery,55.445995
+2026-01-10,P009,Spaghetti Pasta 500g,Grocery,39.04974
+2026-01-10,P008,Chickpeas 1kg,Grocery,31.46024
+2026-01-10,P007,Salt 800g,Grocery,80.48509
+2026-01-10,P006,Black Tea 430g,Grocery,62.052643
+2026-01-10,P005,Red Lentils 1kg,Grocery,79.96286
+2026-01-10,P004,Sugar 1kg,Grocery,82.89521
+2026-01-10,P003,Cooking Oil 3L,Grocery,59.197777
+2026-01-10,P011,Mineral Water 1.5L,Beverages,77.856766
+2026-01-10,P048,Hair Oil 200ml,Personal Care,16.237951
+2026-01-10,P050,Sunscreen SPF50 100ml,Personal Care,47.847168
+2026-01-11,P049,Shaving Foam 200g,Personal Care,23.992117
+2026-01-11,P037,Kitchen Towel Roll,Household,15.43161
+2026-01-11,P027,ORS Sachets,Pharmacy,45.592453
+2026-01-11,P038,Glass Cleaner 500ml,Household,48.254597
+2026-01-11,P015,Green Tea Pack,Beverages,94.55854
+2026-01-11,P016,Mango Juice 1L,Beverages,44.70182
+2026-01-11,P017,Lemon Soda 1.5L,Beverages,43.764477
+2026-01-11,P018,Iced Coffee Can,Beverages,56.108215
+2026-01-11,P024,Antiseptic Liquid 250ml,Pharmacy,16.02703
+2026-01-11,P020,Sports Drink 500ml,Beverages,36.752712
+2026-01-11,P011,Mineral Water 1.5L,Beverages,76.32267
+2026-01-11,P021,Paracetamol 500mg Strip,Pharmacy,51.92695
+2026-01-11,P025,Bandage Roll,Pharmacy,35.433594
+2026-01-11,P010,Tomato Ketchup 800g,Grocery,56.22761
+2026-01-11,P009,Spaghetti Pasta 500g,Grocery,36.77537
+2026-01-11,P008,Chickpeas 1kg,Grocery,30.599926
+2026-01-11,P007,Salt 800g,Grocery,81.06886
+2026-01-11,P006,Black Tea 430g,Grocery,63.166275
+2026-01-11,P005,Red Lentils 1kg,Grocery,77.93867
+2026-01-11,P004,Sugar 1kg,Grocery,77.60232
+2026-01-11,P003,Cooking Oil 3L,Grocery,59.2687
+2026-01-11,P013,Orange Juice 1L,Beverages,87.15325
+2026-01-11,P014,Energy Drink 250ml,Beverages,52.57851
+2026-01-11,P019,Milk 1L,Beverages,41.619686
+2026-01-11,P043,Toothbrush Medium,Personal Care,60.016483
+2026-01-11,P044,Hand Wash 500ml,Personal Care,36.76002
+2026-01-11,P048,Hair Oil 200ml,Personal Care,16.215654
+2026-01-11,P040,Air Freshener 300ml,Household,26.83189
+2026-01-11,P041,Shampoo 400ml,Personal Care,22.605309
+2026-01-11,P042,Toothpaste 150g,Personal Care,22.362505
+2026-01-11,P001,Basmati Rice 5kg,Grocery,48.951153
+2026-01-11,P022,Cough Syrup 120ml,Pharmacy,15.038366
+2026-01-11,P045,Body Lotion 400ml,Personal Care,36.978874
+2026-01-11,P046,Face Wash 100ml,Personal Care,43.485126
+2026-01-11,P026,Hand Sanitizer 500ml,Pharmacy,73.11428
+2026-01-11,P002,Wheat Flour 10kg,Grocery,58.778786
+2026-01-11,P039,Sponge Scrub Pack,Household,14.834407
+2026-01-11,P012,Cola Drink 1.5L,Beverages,86.08155
+2026-01-11,P047,Deodorant Spray 150ml,Personal Care,17.664501
+2026-01-11,P035,Tissue Box 200 Pulls,Household,37.270245
+2026-01-11,P034,Toilet Cleaner 500ml,Household,30.028847
+2026-01-11,P033,Floor Cleaner 1L,Household,11.198529
+2026-01-11,P032,Laundry Detergent 2kg,Household,23.862103
+2026-01-11,P031,Dishwashing Liquid 750ml,Household,22.345247
+2026-01-11,P030,Pain Relief Gel,Pharmacy,23.400974
+2026-01-11,P029,Antacid Tablets,Pharmacy,29.888521
+2026-01-11,P023,Vitamin C Tablets,Pharmacy,18.952774
+2026-01-11,P028,Digital Thermometer,Pharmacy,23.790272
+2026-01-11,P036,Garbage Bags Roll,Household,27.356443
+2026-01-11,P050,Sunscreen SPF50 100ml,Personal Care,47.57478
+2026-01-12,P026,Hand Sanitizer 500ml,Pharmacy,54.145412
+2026-01-12,P046,Face Wash 100ml,Personal Care,33.54136
+2026-01-12,P045,Body Lotion 400ml,Personal Care,27.525545
+2026-01-12,P022,Cough Syrup 120ml,Pharmacy,11.765964
+2026-01-12,P048,Hair Oil 200ml,Personal Care,12.600959
+2026-01-12,P042,Toothpaste 150g,Personal Care,16.785244
+2026-01-12,P041,Shampoo 400ml,Personal Care,17.634
+2026-01-12,P040,Air Freshener 300ml,Household,20.259712
+2026-01-12,P001,Basmati Rice 5kg,Grocery,40.67143
+2026-01-12,P002,Wheat Flour 10kg,Grocery,44.178764
+2026-01-12,P028,Digital Thermometer,Pharmacy,17.912136
+2026-01-12,P012,Cola Drink 1.5L,Beverages,69.65444
+2026-01-12,P047,Deodorant Spray 150ml,Personal Care,15.560152
+2026-01-12,P035,Tissue Box 200 Pulls,Household,28.934822
+2026-01-12,P034,Toilet Cleaner 500ml,Household,22.373608
+2026-01-12,P033,Floor Cleaner 1L,Household,9.333761
+2026-01-12,P032,Laundry Detergent 2kg,Household,18.43799
+2026-01-12,P031,Dishwashing Liquid 750ml,Household,16.97528
+2026-01-12,P030,Pain Relief Gel,Pharmacy,17.61038
+2026-01-12,P029,Antacid Tablets,Pharmacy,22.757904
+2026-01-12,P023,Vitamin C Tablets,Pharmacy,15.615416
+2026-01-12,P044,Hand Wash 500ml,Personal Care,27.448046
+2026-01-12,P039,Sponge Scrub Pack,Household,11.915433
+2026-01-12,P043,Toothbrush Medium,Personal Care,44.877186
+2026-01-12,P025,Bandage Roll,Pharmacy,26.980883
+2026-01-12,P014,Energy Drink 250ml,Beverages,38.479393
+2026-01-12,P036,Garbage Bags Roll,Household,20.798962
+2026-01-12,P049,Shaving Foam 200g,Personal Care,17.731274
+2026-01-12,P037,Kitchen Towel Roll,Household,12.394244
+2026-01-12,P027,ORS Sachets,Pharmacy,33.54179
+2026-01-12,P038,Glass Cleaner 500ml,Household,37.212353
+2026-01-12,P015,Green Tea Pack,Beverages,71.306015
+2026-01-12,P016,Mango Juice 1L,Beverages,34.143196
+2026-01-12,P017,Lemon Soda 1.5L,Beverages,34.27267
+2026-01-12,P018,Iced Coffee Can,Beverages,42.911404
+2026-01-12,P024,Antiseptic Liquid 250ml,Pharmacy,12.914695
+2026-01-12,P019,Milk 1L,Beverages,30.284187
+2026-01-12,P020,Sports Drink 500ml,Beverages,28.265505
+2026-01-12,P021,Paracetamol 500mg Strip,Pharmacy,39.16784
+2026-01-12,P010,Tomato Ketchup 800g,Grocery,40.509533
+2026-01-12,P009,Spaghetti Pasta 500g,Grocery,27.619577
+2026-01-12,P008,Chickpeas 1kg,Grocery,23.453854
+2026-01-12,P007,Salt 800g,Grocery,58.82382
+2026-01-12,P006,Black Tea 430g,Grocery,46.18344
+2026-01-12,P005,Red Lentils 1kg,Grocery,58.749
+2026-01-12,P004,Sugar 1kg,Grocery,58.169277
+2026-01-12,P003,Cooking Oil 3L,Grocery,46.79675
+2026-01-12,P013,Orange Juice 1L,Beverages,61.829853
+2026-01-12,P011,Mineral Water 1.5L,Beverages,54.085598
+2026-01-12,P050,Sunscreen SPF50 100ml,Personal Care,36.49744
+2026-01-13,P018,Iced Coffee Can,Beverages,42.30837
+2026-01-13,P017,Lemon Soda 1.5L,Beverages,33.65911
+2026-01-13,P016,Mango Juice 1L,Beverages,33.744797
+2026-01-13,P015,Green Tea Pack,Beverages,69.68002
+2026-01-13,P036,Garbage Bags Roll,Household,20.631475
+2026-01-13,P027,ORS Sachets,Pharmacy,33.00028
+2026-01-13,P037,Kitchen Towel Roll,Household,12.323256
+2026-01-13,P049,Shaving Foam 200g,Personal Care,17.457026
+2026-01-13,P038,Glass Cleaner 500ml,Household,37.080254
+2026-01-13,P024,Antiseptic Liquid 250ml,Pharmacy,12.934719
+2026-01-13,P013,Orange Juice 1L,Beverages,62.208683
+2026-01-13,P020,Sports Drink 500ml,Beverages,27.9307
+2026-01-13,P021,Paracetamol 500mg Strip,Pharmacy,38.187775
+2026-01-13,P010,Tomato Ketchup 800g,Grocery,39.930347
+2026-01-13,P009,Spaghetti Pasta 500g,Grocery,28.464544
+2026-01-13,P008,Chickpeas 1kg,Grocery,23.108501
+2026-01-13,P007,Salt 800g,Grocery,58.68438
+2026-01-13,P006,Black Tea 430g,Grocery,45.40457
+2026-01-13,P005,Red Lentils 1kg,Grocery,56.94162
+2026-01-13,P004,Sugar 1kg,Grocery,56.35863
+2026-01-13,P003,Cooking Oil 3L,Grocery,46.66005
+2026-01-13,P014,Energy Drink 250ml,Beverages,38.78478
+2026-01-13,P019,Milk 1L,Beverages,30.197596
+2026-01-13,P025,Bandage Roll,Pharmacy,27.125355
+2026-01-13,P047,Deodorant Spray 150ml,Personal Care,14.91726
+2026-01-13,P039,Sponge Scrub Pack,Household,11.846879
+2026-01-13,P011,Mineral Water 1.5L,Beverages,53.24487
+2026-01-13,P026,Hand Sanitizer 500ml,Pharmacy,53.456066
+2026-01-13,P046,Face Wash 100ml,Personal Care,34.897564
+2026-01-13,P045,Body Lotion 400ml,Personal Care,27.73296
+2026-01-13,P022,Cough Syrup 120ml,Pharmacy,11.817022
+2026-01-13,P048,Hair Oil 200ml,Personal Care,12.615064
+2026-01-13,P042,Toothpaste 150g,Personal Care,16.78829
+2026-01-13,P041,Shampoo 400ml,Personal Care,17.640287
+2026-01-13,P040,Air Freshener 300ml,Household,20.488462
+2026-01-13,P001,Basmati Rice 5kg,Grocery,41.561817
+2026-01-13,P043,Toothbrush Medium,Personal Care,44.487614
+2026-01-13,P002,Wheat Flour 10kg,Grocery,41.70083
+2026-01-13,P012,Cola Drink 1.5L,Beverages,61.425438
+2026-01-13,P035,Tissue Box 200 Pulls,Household,29.074987
+2026-01-13,P034,Toilet Cleaner 500ml,Household,22.190477
+2026-01-13,P033,Floor Cleaner 1L,Household,9.0523
+2026-01-13,P032,Laundry Detergent 2kg,Household,18.648447
+2026-01-13,P031,Dishwashing Liquid 750ml,Household,16.749117
+2026-01-13,P030,Pain Relief Gel,Pharmacy,17.533257
+2026-01-13,P029,Antacid Tablets,Pharmacy,22.78469
+2026-01-13,P023,Vitamin C Tablets,Pharmacy,15.9537
+2026-01-13,P044,Hand Wash 500ml,Personal Care,28.510344
+2026-01-13,P028,Digital Thermometer,Pharmacy,17.685827
+2026-01-13,P050,Sunscreen SPF50 100ml,Personal Care,35.898067
+2026-01-14,P040,Air Freshener 300ml,Household,21.139002
+2026-01-14,P041,Shampoo 400ml,Personal Care,18.104122
+2026-01-14,P042,Toothpaste 150g,Personal Care,17.389837
+2026-01-14,P048,Hair Oil 200ml,Personal Care,13.48509
+2026-01-14,P011,Mineral Water 1.5L,Beverages,55.321976
+2026-01-14,P045,Body Lotion 400ml,Personal Care,29.066525
+2026-01-14,P046,Face Wash 100ml,Personal Care,36.13605
+2026-01-14,P026,Hand Sanitizer 500ml,Pharmacy,58.42892
+2026-01-14,P022,Cough Syrup 120ml,Pharmacy,12.041813
+2026-01-14,P001,Basmati Rice 5kg,Grocery,43.02685
+2026-01-14,P044,Hand Wash 500ml,Personal Care,28.642696
+2026-01-14,P002,Wheat Flour 10kg,Grocery,44.462242
+2026-01-14,P012,Cola Drink 1.5L,Beverages,65.783745
+2026-01-14,P035,Tissue Box 200 Pulls,Household,29.96681
+2026-01-14,P034,Toilet Cleaner 500ml,Household,23.22447
+2026-01-14,P033,Floor Cleaner 1L,Household,9.348934
+2026-01-14,P032,Laundry Detergent 2kg,Household,19.206638
+2026-01-14,P031,Dishwashing Liquid 750ml,Household,17.13699
+2026-01-14,P030,Pain Relief Gel,Pharmacy,18.198732
+2026-01-14,P029,Antacid Tablets,Pharmacy,23.974054
+2026-01-14,P023,Vitamin C Tablets,Pharmacy,16.270367
+2026-01-14,P039,Sponge Scrub Pack,Household,12.232913
+2026-01-14,P043,Toothbrush Medium,Personal Care,47.353172
+2026-01-14,P047,Deodorant Spray 150ml,Personal Care,17.489094
+2026-01-14,P021,Paracetamol 500mg Strip,Pharmacy,41.52994
+2026-01-14,P019,Milk 1L,Beverages,32.81898
+2026-01-14,P028,Digital Thermometer,Pharmacy,18.4033
+2026-01-14,P018,Iced Coffee Can,Beverages,46.244198
+2026-01-14,P017,Lemon Soda 1.5L,Beverages,34.59864
+2026-01-14,P016,Mango Juice 1L,Beverages,35.109077
+2026-01-14,P015,Green Tea Pack,Beverages,72.80212
+2026-01-14,P036,Garbage Bags Roll,Household,21.558199
+2026-01-14,P027,ORS Sachets,Pharmacy,35.57076
+2026-01-14,P037,Kitchen Towel Roll,Household,12.731033
+2026-01-14,P049,Shaving Foam 200g,Personal Care,18.104
+2026-01-14,P038,Glass Cleaner 500ml,Household,39.293903
+2026-01-14,P025,Bandage Roll,Pharmacy,27.949785
+2026-01-14,P024,Antiseptic Liquid 250ml,Pharmacy,14.143819
+2026-01-14,P020,Sports Drink 500ml,Beverages,29.134922
+2026-01-14,P010,Tomato Ketchup 800g,Grocery,41.665745
+2026-01-14,P009,Spaghetti Pasta 500g,Grocery,29.670736
+2026-01-14,P008,Chickpeas 1kg,Grocery,23.573206
+2026-01-14,P007,Salt 800g,Grocery,61.95859
+2026-01-14,P006,Black Tea 430g,Grocery,46.420113
+2026-01-14,P005,Red Lentils 1kg,Grocery,61.72484
+2026-01-14,P004,Sugar 1kg,Grocery,60.05307
+2026-01-14,P003,Cooking Oil 3L,Grocery,49.418194
+2026-01-14,P014,Energy Drink 250ml,Beverages,40.778904
+2026-01-14,P013,Orange Juice 1L,Beverages,67.47105
+2026-01-14,P050,Sunscreen SPF50 100ml,Personal Care,38.000088
+2026-01-15,P049,Shaving Foam 200g,Personal Care,19.200764
+2026-01-15,P037,Kitchen Towel Roll,Household,12.921002
+2026-01-15,P027,ORS Sachets,Pharmacy,36.474186
+2026-01-15,P036,Garbage Bags Roll,Household,23.162918
+2026-01-15,P028,Digital Thermometer,Pharmacy,19.307636
+2026-01-15,P016,Mango Juice 1L,Beverages,36.835587
+2026-01-15,P017,Lemon Soda 1.5L,Beverages,37.61733
+2026-01-15,P018,Iced Coffee Can,Beverages,47.720222
+2026-01-15,P015,Green Tea Pack,Beverages,79.36688
+2026-01-15,P038,Glass Cleaner 500ml,Household,40.33752
+2026-01-15,P014,Energy Drink 250ml,Beverages,42.02735
+2026-01-15,P024,Antiseptic Liquid 250ml,Pharmacy,14.142736
+2026-01-15,P020,Sports Drink 500ml,Beverages,30.887844
+2026-01-15,P010,Tomato Ketchup 800g,Grocery,43.367416
+2026-01-15,P009,Spaghetti Pasta 500g,Grocery,31.510624
+2026-01-15,P008,Chickpeas 1kg,Grocery,25.217491
+2026-01-15,P007,Salt 800g,Grocery,66.72723
+2026-01-15,P006,Black Tea 430g,Grocery,49.111267
+2026-01-15,P005,Red Lentils 1kg,Grocery,67.28797
+2026-01-15,P004,Sugar 1kg,Grocery,65.13566
+2026-01-15,P003,Cooking Oil 3L,Grocery,51.131844
+2026-01-15,P019,Milk 1L,Beverages,33.571857
+2026-01-15,P025,Bandage Roll,Pharmacy,30.151646
+2026-01-15,P021,Paracetamol 500mg Strip,Pharmacy,42.8447
+2026-01-15,P012,Cola Drink 1.5L,Beverages,67.1335
+2026-01-15,P043,Toothbrush Medium,Personal Care,47.95458
+2026-01-15,P013,Orange Juice 1L,Beverages,69.803635
+2026-01-15,P040,Air Freshener 300ml,Household,22.469387
+2026-01-15,P041,Shampoo 400ml,Personal Care,18.822687
+2026-01-15,P042,Toothpaste 150g,Personal Care,19.002886
+2026-01-15,P048,Hair Oil 200ml,Personal Care,14.326077
+2026-01-15,P011,Mineral Water 1.5L,Beverages,58.81961
+2026-01-15,P045,Body Lotion 400ml,Personal Care,30.92987
+2026-01-15,P046,Face Wash 100ml,Personal Care,36.925953
+2026-01-15,P026,Hand Sanitizer 500ml,Pharmacy,61.74606
+2026-01-15,P022,Cough Syrup 120ml,Pharmacy,12.289215
+2026-01-15,P047,Deodorant Spray 150ml,Personal Care,18.621262
+2026-01-15,P001,Basmati Rice 5kg,Grocery,44.731983
+2026-01-15,P002,Wheat Flour 10kg,Grocery,45.768486
+2026-01-15,P035,Tissue Box 200 Pulls,Household,31.438757
+2026-01-15,P034,Toilet Cleaner 500ml,Household,24.866873
+2026-01-15,P033,Floor Cleaner 1L,Household,9.533237
+2026-01-15,P032,Laundry Detergent 2kg,Household,20.338943
+2026-01-15,P031,Dishwashing Liquid 750ml,Household,18.328217
+2026-01-15,P030,Pain Relief Gel,Pharmacy,19.73071
+2026-01-15,P029,Antacid Tablets,Pharmacy,25.177547
+2026-01-15,P023,Vitamin C Tablets,Pharmacy,16.26837
+2026-01-15,P039,Sponge Scrub Pack,Household,12.399112
+2026-01-15,P044,Hand Wash 500ml,Personal Care,30.813951
+2026-01-15,P050,Sunscreen SPF50 100ml,Personal Care,39.916145
+2026-01-16,P026,Hand Sanitizer 500ml,Pharmacy,72.00828
+2026-01-16,P046,Face Wash 100ml,Personal Care,42.253056
+2026-01-16,P045,Body Lotion 400ml,Personal Care,35.48361
+2026-01-16,P011,Mineral Water 1.5L,Beverages,66.65078
+2026-01-16,P013,Orange Juice 1L,Beverages,79.72616
+2026-01-16,P042,Toothpaste 150g,Personal Care,21.215487
+2026-01-16,P041,Shampoo 400ml,Personal Care,21.780579
+2026-01-16,P040,Air Freshener 300ml,Household,25.747494
+2026-01-16,P048,Hair Oil 200ml,Personal Care,16.41949
+2026-01-16,P022,Cough Syrup 120ml,Pharmacy,13.959478
+2026-01-16,P039,Sponge Scrub Pack,Household,14.122718
+2026-01-16,P001,Basmati Rice 5kg,Grocery,52.338036
+2026-01-16,P002,Wheat Flour 10kg,Grocery,54.419106
+2026-01-16,P035,Tissue Box 200 Pulls,Household,36.778065
+2026-01-16,P034,Toilet Cleaner 500ml,Household,28.168482
+2026-01-16,P033,Floor Cleaner 1L,Household,10.775492
+2026-01-16,P032,Laundry Detergent 2kg,Household,23.766426
+2026-01-16,P031,Dishwashing Liquid 750ml,Household,21.059246
+2026-01-16,P030,Pain Relief Gel,Pharmacy,22.294395
+2026-01-16,P029,Antacid Tablets,Pharmacy,29.266294
+2026-01-16,P023,Vitamin C Tablets,Pharmacy,18.394955
+2026-01-16,P043,Toothbrush Medium,Personal Care,56.209305
+2026-01-16,P047,Deodorant Spray 150ml,Personal Care,20.103825
+2026-01-16,P012,Cola Drink 1.5L,Beverages,73.58273
+2026-01-16,P020,Sports Drink 500ml,Beverages,35.52019
+2026-01-16,P025,Bandage Roll,Pharmacy,35.515728
+2026-01-16,P044,Hand Wash 500ml,Personal Care,35.267303
+2026-01-16,P049,Shaving Foam 200g,Personal Care,22.173058
+2026-01-16,P037,Kitchen Towel Roll,Household,14.639365
+2026-01-16,P027,ORS Sachets,Pharmacy,42.572998
+2026-01-16,P036,Garbage Bags Roll,Household,26.354162
+2026-01-16,P028,Digital Thermometer,Pharmacy,22.23128
+2026-01-16,P016,Mango Juice 1L,Beverages,43.22133
+2026-01-16,P017,Lemon Soda 1.5L,Beverages,44.189846
+2026-01-16,P018,Iced Coffee Can,Beverages,58.810158
+2026-01-16,P015,Green Tea Pack,Beverages,93.37321
+2026-01-16,P021,Paracetamol 500mg Strip,Pharmacy,49.39195
+2026-01-16,P038,Glass Cleaner 500ml,Household,46.0323
+2026-01-16,P024,Antiseptic Liquid 250ml,Pharmacy,16.03675
+2026-01-16,P010,Tomato Ketchup 800g,Grocery,52.441086
+2026-01-16,P009,Spaghetti Pasta 500g,Grocery,36.12227
+2026-01-16,P008,Chickpeas 1kg,Grocery,30.46867
+2026-01-16,P007,Salt 800g,Grocery,75.694244
+2026-01-16,P006,Black Tea 430g,Grocery,56.333996
+2026-01-16,P005,Red Lentils 1kg,Grocery,77.081696
+2026-01-16,P004,Sugar 1kg,Grocery,76.50153
+2026-01-16,P003,Cooking Oil 3L,Grocery,60.28926
+2026-01-16,P019,Milk 1L,Beverages,39.736485
+2026-01-16,P014,Energy Drink 250ml,Beverages,50.67971
+2026-01-16,P050,Sunscreen SPF50 100ml,Personal Care,45.739437
+2026-01-17,P044,Hand Wash 500ml,Personal Care,38.833477
+2026-01-17,P049,Shaving Foam 200g,Personal Care,24.257341
+2026-01-17,P037,Kitchen Towel Roll,Household,15.957667
+2026-01-17,P027,ORS Sachets,Pharmacy,47.825672
+2026-01-17,P036,Garbage Bags Roll,Household,28.450209
+2026-01-17,P028,Digital Thermometer,Pharmacy,24.53937
+2026-01-17,P016,Mango Juice 1L,Beverages,49.710533
+2026-01-17,P017,Lemon Soda 1.5L,Beverages,47.724945
+2026-01-17,P018,Iced Coffee Can,Beverages,63.369946
+2026-01-17,P015,Green Tea Pack,Beverages,99.478806
+2026-01-17,P019,Milk 1L,Beverages,41.00762
+2026-01-17,P038,Glass Cleaner 500ml,Household,51.4012
+2026-01-17,P024,Antiseptic Liquid 250ml,Pharmacy,16.44
+2026-01-17,P010,Tomato Ketchup 800g,Grocery,55.96769
+2026-01-17,P009,Spaghetti Pasta 500g,Grocery,39.13252
+2026-01-17,P008,Chickpeas 1kg,Grocery,32.995903
+2026-01-17,P007,Salt 800g,Grocery,80.758354
+2026-01-17,P006,Black Tea 430g,Grocery,64.30854
+2026-01-17,P005,Red Lentils 1kg,Grocery,82.83266
+2026-01-17,P004,Sugar 1kg,Grocery,83.48257
+2026-01-17,P003,Cooking Oil 3L,Grocery,67.17763
+2026-01-17,P025,Bandage Roll,Pharmacy,39.03998
+2026-01-17,P021,Paracetamol 500mg Strip,Pharmacy,55.29642
+2026-01-17,P020,Sports Drink 500ml,Beverages,38.43567
+2026-01-17,P002,Wheat Flour 10kg,Grocery,56.44752
+2026-01-17,P047,Deodorant Spray 150ml,Personal Care,19.403563
+2026-01-17,P014,Energy Drink 250ml,Beverages,54.867043
+2026-01-17,P026,Hand Sanitizer 500ml,Pharmacy,77.45692
+2026-01-17,P046,Face Wash 100ml,Personal Care,48.98712
+2026-01-17,P045,Body Lotion 400ml,Personal Care,38.027714
+2026-01-17,P011,Mineral Water 1.5L,Beverages,73.62267
+2026-01-17,P013,Orange Juice 1L,Beverages,88.77274
+2026-01-17,P042,Toothpaste 150g,Personal Care,23.378166
+2026-01-17,P041,Shampoo 400ml,Personal Care,23.931475
+2026-01-17,P040,Air Freshener 300ml,Household,27.921772
+2026-01-17,P048,Hair Oil 200ml,Personal Care,17.937927
+2026-01-17,P012,Cola Drink 1.5L,Beverages,77.85357
+2026-01-17,P022,Cough Syrup 120ml,Pharmacy,15.187943
+2026-01-17,P001,Basmati Rice 5kg,Grocery,53.3589
+2026-01-17,P035,Tissue Box 200 Pulls,Household,38.841118
+2026-01-17,P034,Toilet Cleaner 500ml,Household,31.04359
+2026-01-17,P033,Floor Cleaner 1L,Household,11.650388
+2026-01-17,P032,Laundry Detergent 2kg,Household,25.319118
+2026-01-17,P031,Dishwashing Liquid 750ml,Household,23.24168
+2026-01-17,P030,Pain Relief Gel,Pharmacy,24.003983
+2026-01-17,P029,Antacid Tablets,Pharmacy,31.999779
+2026-01-17,P023,Vitamin C Tablets,Pharmacy,17.943768
+2026-01-17,P043,Toothbrush Medium,Personal Care,63.0347
+2026-01-17,P039,Sponge Scrub Pack,Household,15.329919
+2026-01-17,P050,Sunscreen SPF50 100ml,Personal Care,49.114967
+2026-01-18,P040,Air Freshener 300ml,Household,27.018644
+2026-01-18,P041,Shampoo 400ml,Personal Care,23.159527
+2026-01-18,P042,Toothpaste 150g,Personal Care,22.406624
+2026-01-18,P013,Orange Juice 1L,Beverages,86.20194
+2026-01-18,P014,Energy Drink 250ml,Beverages,53.83519
+2026-01-18,P045,Body Lotion 400ml,Personal Care,37.660885
+2026-01-18,P046,Face Wash 100ml,Personal Care,43.834118
+2026-01-18,P026,Hand Sanitizer 500ml,Pharmacy,70.40554
+2026-01-18,P011,Mineral Water 1.5L,Beverages,69.317245
+2026-01-18,P048,Hair Oil 200ml,Personal Care,17.507717
+2026-01-18,P043,Toothbrush Medium,Personal Care,61.35817
+2026-01-18,P022,Cough Syrup 120ml,Pharmacy,14.620634
+2026-01-18,P001,Basmati Rice 5kg,Grocery,47.081406
+2026-01-18,P035,Tissue Box 200 Pulls,Household,37.627823
+2026-01-18,P034,Toilet Cleaner 500ml,Household,29.769073
+2026-01-18,P033,Floor Cleaner 1L,Household,11.302282
+2026-01-18,P032,Laundry Detergent 2kg,Household,24.370792
+2026-01-18,P031,Dishwashing Liquid 750ml,Household,22.510727
+2026-01-18,P030,Pain Relief Gel,Pharmacy,22.985851
+2026-01-18,P029,Antacid Tablets,Pharmacy,29.672081
+2026-01-18,P023,Vitamin C Tablets,Pharmacy,18.74383
+2026-01-18,P047,Deodorant Spray 150ml,Personal Care,17.183802
+2026-01-18,P012,Cola Drink 1.5L,Beverages,70.00443
+2026-01-18,P002,Wheat Flour 10kg,Grocery,54.074135
+2026-01-18,P024,Antiseptic Liquid 250ml,Pharmacy,15.718063
+2026-01-18,P021,Paracetamol 500mg Strip,Pharmacy,52.95249
+2026-01-18,P039,Sponge Scrub Pack,Household,15.000387
+2026-01-18,P044,Hand Wash 500ml,Personal Care,36.840576
+2026-01-18,P049,Shaving Foam 200g,Personal Care,23.45779
+2026-01-18,P037,Kitchen Towel Roll,Household,15.148528
+2026-01-18,P027,ORS Sachets,Pharmacy,45.394917
+2026-01-18,P036,Garbage Bags Roll,Household,27.165714
+2026-01-18,P028,Digital Thermometer,Pharmacy,23.368303
+2026-01-18,P016,Mango Juice 1L,Beverages,46.705627
+2026-01-18,P017,Lemon Soda 1.5L,Beverages,46.233227
+2026-01-18,P018,Iced Coffee Can,Beverages,57.65955
+2026-01-18,P020,Sports Drink 500ml,Beverages,37.439007
+2026-01-18,P015,Green Tea Pack,Beverages,95.183685
+2026-01-18,P038,Glass Cleaner 500ml,Household,49.435303
+2026-01-18,P010,Tomato Ketchup 800g,Grocery,53.470192
+2026-01-18,P009,Spaghetti Pasta 500g,Grocery,37.256023
+2026-01-18,P008,Chickpeas 1kg,Grocery,31.759893
+2026-01-18,P007,Salt 800g,Grocery,77.71363
+2026-01-18,P006,Black Tea 430g,Grocery,62.067467
+2026-01-18,P005,Red Lentils 1kg,Grocery,77.83691
+2026-01-18,P004,Sugar 1kg,Grocery,77.057915
+2026-01-18,P003,Cooking Oil 3L,Grocery,63.40549
+2026-01-18,P025,Bandage Roll,Pharmacy,36.66235
+2026-01-18,P019,Milk 1L,Beverages,39.248295
+2026-01-18,P050,Sunscreen SPF50 100ml,Personal Care,49.005627
+2026-01-19,P017,Lemon Soda 1.5L,Beverages,36.336926
+2026-01-19,P016,Mango Juice 1L,Beverages,36.86769
+2026-01-19,P028,Digital Thermometer,Pharmacy,17.46456
+2026-01-19,P036,Garbage Bags Roll,Household,20.234388
+2026-01-19,P039,Sponge Scrub Pack,Household,11.898951
+2026-01-19,P037,Kitchen Towel Roll,Household,12.2669
+2026-01-19,P049,Shaving Foam 200g,Personal Care,17.769701
+2026-01-19,P044,Hand Wash 500ml,Personal Care,27.738613
+2026-01-19,P027,ORS Sachets,Pharmacy,34.04141
+2026-01-19,P018,Iced Coffee Can,Beverages,42.464916
+2026-01-19,P025,Bandage Roll,Pharmacy,27.975286
+2026-01-19,P015,Green Tea Pack,Beverages,70.01885
+2026-01-19,P038,Glass Cleaner 500ml,Household,37.134655
+2026-01-19,P010,Tomato Ketchup 800g,Grocery,39.96934
+2026-01-19,P009,Spaghetti Pasta 500g,Grocery,28.894053
+2026-01-19,P008,Chickpeas 1kg,Grocery,24.301085
+2026-01-19,P007,Salt 800g,Grocery,58.589066
+2026-01-19,P006,Black Tea 430g,Grocery,44.07478
+2026-01-19,P005,Red Lentils 1kg,Grocery,58.140327
+2026-01-19,P004,Sugar 1kg,Grocery,59.8052
+2026-01-19,P003,Cooking Oil 3L,Grocery,48.668217
+2026-01-19,P021,Paracetamol 500mg Strip,Pharmacy,39.92617
+2026-01-19,P020,Sports Drink 500ml,Beverages,27.90445
+2026-01-19,P024,Antiseptic Liquid 250ml,Pharmacy,12.54296
+2026-01-19,P001,Basmati Rice 5kg,Grocery,38.666332
+2026-01-19,P012,Cola Drink 1.5L,Beverages,58.624107
+2026-01-19,P019,Milk 1L,Beverages,27.886007
+2026-01-19,P040,Air Freshener 300ml,Household,19.857555
+2026-01-19,P041,Shampoo 400ml,Personal Care,17.639208
+2026-01-19,P042,Toothpaste 150g,Personal Care,15.900378
+2026-01-19,P013,Orange Juice 1L,Beverages,62.480877
+2026-01-19,P014,Energy Drink 250ml,Beverages,40.642834
+2026-01-19,P045,Body Lotion 400ml,Personal Care,28.0452
+2026-01-19,P046,Face Wash 100ml,Personal Care,33.938595
+2026-01-19,P026,Hand Sanitizer 500ml,Pharmacy,50.30984
+2026-01-19,P011,Mineral Water 1.5L,Beverages,52.596462
+2026-01-19,P002,Wheat Flour 10kg,Grocery,42.15559
+2026-01-19,P048,Hair Oil 200ml,Personal Care,13.513268
+2026-01-19,P022,Cough Syrup 120ml,Pharmacy,11.764491
+2026-01-19,P035,Tissue Box 200 Pulls,Household,29.086554
+2026-01-19,P034,Toilet Cleaner 500ml,Household,21.886208
+2026-01-19,P033,Floor Cleaner 1L,Household,9.106064
+2026-01-19,P032,Laundry Detergent 2kg,Household,18.928474
+2026-01-19,P031,Dishwashing Liquid 750ml,Household,17.417427
+2026-01-19,P030,Pain Relief Gel,Pharmacy,17.475227
+2026-01-19,P029,Antacid Tablets,Pharmacy,22.46064
+2026-01-19,P023,Vitamin C Tablets,Pharmacy,15.102578
+2026-01-19,P047,Deodorant Spray 150ml,Personal Care,11.529301
+2026-01-19,P043,Toothbrush Medium,Personal Care,45.677776
+2026-01-19,P050,Sunscreen SPF50 100ml,Personal Care,36.797016
+2026-01-20,P026,Hand Sanitizer 500ml,Pharmacy,49.870663
+2026-01-20,P046,Face Wash 100ml,Personal Care,33.823395
+2026-01-20,P045,Body Lotion 400ml,Personal Care,27.63123
+2026-01-20,P014,Energy Drink 250ml,Beverages,40.609726
+2026-01-20,P019,Milk 1L,Beverages,28.101583
+2026-01-20,P042,Toothpaste 150g,Personal Care,15.939267
+2026-01-20,P041,Shampoo 400ml,Personal Care,17.31841
+2026-01-20,P040,Air Freshener 300ml,Household,19.902458
+2026-01-20,P013,Orange Juice 1L,Beverages,64.105896
+2026-01-20,P011,Mineral Water 1.5L,Beverages,52.94411
+2026-01-20,P047,Deodorant Spray 150ml,Personal Care,11.491572
+2026-01-20,P048,Hair Oil 200ml,Personal Care,13.556438
+2026-01-20,P022,Cough Syrup 120ml,Pharmacy,11.752635
+2026-01-20,P035,Tissue Box 200 Pulls,Household,29.127996
+2026-01-20,P034,Toilet Cleaner 500ml,Household,21.817673
+2026-01-20,P033,Floor Cleaner 1L,Household,9.129474
+2026-01-20,P032,Laundry Detergent 2kg,Household,18.458157
+2026-01-20,P031,Dishwashing Liquid 750ml,Household,17.092484
+2026-01-20,P030,Pain Relief Gel,Pharmacy,16.788157
+2026-01-20,P029,Antacid Tablets,Pharmacy,22.586987
+2026-01-20,P023,Vitamin C Tablets,Pharmacy,15.180004
+2026-01-20,P012,Cola Drink 1.5L,Beverages,59.164055
+2026-01-20,P002,Wheat Flour 10kg,Grocery,41.478497
+2026-01-20,P001,Basmati Rice 5kg,Grocery,38.53435
+2026-01-20,P038,Glass Cleaner 500ml,Household,36.508198
+2026-01-20,P020,Sports Drink 500ml,Beverages,27.974699
+2026-01-20,P043,Toothbrush Medium,Personal Care,43.604393
+2026-01-20,P017,Lemon Soda 1.5L,Beverages,34.68088
+2026-01-20,P016,Mango Juice 1L,Beverages,36.658802
+2026-01-20,P028,Digital Thermometer,Pharmacy,17.109983
+2026-01-20,P036,Garbage Bags Roll,Household,20.113178
+2026-01-20,P039,Sponge Scrub Pack,Household,11.872791
+2026-01-20,P037,Kitchen Towel Roll,Household,12.202182
+2026-01-20,P049,Shaving Foam 200g,Personal Care,17.3858
+2026-01-20,P044,Hand Wash 500ml,Personal Care,27.87769
+2026-01-20,P027,ORS Sachets,Pharmacy,33.669914
+2026-01-20,P024,Antiseptic Liquid 250ml,Pharmacy,12.547357
+2026-01-20,P018,Iced Coffee Can,Beverages,42.135223
+2026-01-20,P015,Green Tea Pack,Beverages,68.93242
+2026-01-20,P010,Tomato Ketchup 800g,Grocery,39.112606
+2026-01-20,P009,Spaghetti Pasta 500g,Grocery,28.291576
+2026-01-20,P008,Chickpeas 1kg,Grocery,24.402502
+2026-01-20,P007,Salt 800g,Grocery,58.75788
+2026-01-20,P006,Black Tea 430g,Grocery,42.280083
+2026-01-20,P005,Red Lentils 1kg,Grocery,55.925804
+2026-01-20,P004,Sugar 1kg,Grocery,58.197216
+2026-01-20,P003,Cooking Oil 3L,Grocery,47.225613
+2026-01-20,P021,Paracetamol 500mg Strip,Pharmacy,38.351982
+2026-01-20,P025,Bandage Roll,Pharmacy,28.123293
+2026-01-20,P050,Sunscreen SPF50 100ml,Personal Care,36.157803
+2026-01-21,P044,Hand Wash 500ml,Personal Care,29.107801
+2026-01-21,P049,Shaving Foam 200g,Personal Care,17.990562
+2026-01-21,P037,Kitchen Towel Roll,Household,12.447968
+2026-01-21,P039,Sponge Scrub Pack,Household,12.162321
+2026-01-21,P043,Toothbrush Medium,Personal Care,45.44292
+2026-01-21,P028,Digital Thermometer,Pharmacy,17.539454
+2026-01-21,P016,Mango Juice 1L,Beverages,36.828445
+2026-01-21,P017,Lemon Soda 1.5L,Beverages,35.81563
+2026-01-21,P036,Garbage Bags Roll,Household,20.952705
+2026-01-21,P027,ORS Sachets,Pharmacy,35.44144
+2026-01-21,P021,Paracetamol 500mg Strip,Pharmacy,40.62618
+2026-01-21,P018,Iced Coffee Can,Beverages,43.528217
+2026-01-21,P015,Green Tea Pack,Beverages,73.40279
+2026-01-21,P010,Tomato Ketchup 800g,Grocery,41.147102
+2026-01-21,P009,Spaghetti Pasta 500g,Grocery,29.535528
+2026-01-21,P008,Chickpeas 1kg,Grocery,24.737532
+2026-01-21,P007,Salt 800g,Grocery,61.28913
+2026-01-21,P006,Black Tea 430g,Grocery,43.646507
+2026-01-21,P005,Red Lentils 1kg,Grocery,59.096638
+2026-01-21,P004,Sugar 1kg,Grocery,59.072495
+2026-01-21,P003,Cooking Oil 3L,Grocery,51.155354
+2026-01-21,P020,Sports Drink 500ml,Beverages,29.096651
+2026-01-21,P024,Antiseptic Liquid 250ml,Pharmacy,12.749352
+2026-01-21,P038,Glass Cleaner 500ml,Household,38.57738
+2026-01-21,P022,Cough Syrup 120ml,Pharmacy,12.115613
+2026-01-21,P002,Wheat Flour 10kg,Grocery,43.188416
+2026-01-21,P025,Bandage Roll,Pharmacy,29.38224
+2026-01-21,P026,Hand Sanitizer 500ml,Pharmacy,53.14503
+2026-01-21,P046,Face Wash 100ml,Personal Care,35.20591
+2026-01-21,P045,Body Lotion 400ml,Personal Care,28.833054
+2026-01-21,P014,Energy Drink 250ml,Beverages,41.074142
+2026-01-21,P019,Milk 1L,Beverages,28.59507
+2026-01-21,P042,Toothpaste 150g,Personal Care,16.71746
+2026-01-21,P041,Shampoo 400ml,Personal Care,17.935173
+2026-01-21,P040,Air Freshener 300ml,Household,20.25229
+2026-01-21,P013,Orange Juice 1L,Beverages,68.44636
+2026-01-21,P001,Basmati Rice 5kg,Grocery,39.2855
+2026-01-21,P011,Mineral Water 1.5L,Beverages,54.71277
+2026-01-21,P048,Hair Oil 200ml,Personal Care,13.503571
+2026-01-21,P035,Tissue Box 200 Pulls,Household,29.817091
+2026-01-21,P034,Toilet Cleaner 500ml,Household,22.940033
+2026-01-21,P033,Floor Cleaner 1L,Household,9.290465
+2026-01-21,P032,Laundry Detergent 2kg,Household,19.032234
+2026-01-21,P031,Dishwashing Liquid 750ml,Household,17.28729
+2026-01-21,P030,Pain Relief Gel,Pharmacy,17.582268
+2026-01-21,P029,Antacid Tablets,Pharmacy,23.394169
+2026-01-21,P023,Vitamin C Tablets,Pharmacy,15.224129
+2026-01-21,P012,Cola Drink 1.5L,Beverages,64.034615
+2026-01-21,P047,Deodorant Spray 150ml,Personal Care,12.576737
+2026-01-21,P050,Sunscreen SPF50 100ml,Personal Care,38.59587
+2026-01-22,P025,Bandage Roll,Pharmacy,31.01888
+2026-01-22,P026,Hand Sanitizer 500ml,Pharmacy,55.67078
+2026-01-22,P046,Face Wash 100ml,Personal Care,36.940315
+2026-01-22,P045,Body Lotion 400ml,Personal Care,30.562435
+2026-01-22,P014,Energy Drink 250ml,Beverages,42.711887
+2026-01-22,P019,Milk 1L,Beverages,31.644613
+2026-01-22,P042,Toothpaste 150g,Personal Care,17.186789
+2026-01-22,P041,Shampoo 400ml,Personal Care,18.5085
+2026-01-22,P040,Air Freshener 300ml,Household,21.871122
+2026-01-22,P013,Orange Juice 1L,Beverages,68.3955
+2026-01-22,P012,Cola Drink 1.5L,Beverages,65.53543
+2026-01-22,P011,Mineral Water 1.5L,Beverages,56.828346
+2026-01-22,P048,Hair Oil 200ml,Personal Care,14.035314
+2026-01-22,P035,Tissue Box 200 Pulls,Household,32.06288
+2026-01-22,P034,Toilet Cleaner 500ml,Household,24.519205
+2026-01-22,P033,Floor Cleaner 1L,Household,9.480703
+2026-01-22,P032,Laundry Detergent 2kg,Household,19.907362
+2026-01-22,P031,Dishwashing Liquid 750ml,Household,18.510984
+2026-01-22,P030,Pain Relief Gel,Pharmacy,18.588358
+2026-01-22,P029,Antacid Tablets,Pharmacy,24.530327
+2026-01-22,P023,Vitamin C Tablets,Pharmacy,15.582376
+2026-01-22,P002,Wheat Flour 10kg,Grocery,45.339676
+2026-01-22,P001,Basmati Rice 5kg,Grocery,40.252144
+2026-01-22,P022,Cough Syrup 120ml,Pharmacy,12.154538
+2026-01-22,P015,Green Tea Pack,Beverages,76.302216
+2026-01-22,P024,Antiseptic Liquid 250ml,Pharmacy,12.959975
+2026-01-22,P047,Deodorant Spray 150ml,Personal Care,13.894709
+2026-01-22,P044,Hand Wash 500ml,Personal Care,30.88084
+2026-01-22,P049,Shaving Foam 200g,Personal Care,19.454657
+2026-01-22,P037,Kitchen Towel Roll,Household,12.84219
+2026-01-22,P039,Sponge Scrub Pack,Household,12.427921
+2026-01-22,P043,Toothbrush Medium,Personal Care,47.78498
+2026-01-22,P028,Digital Thermometer,Pharmacy,18.874195
+2026-01-22,P016,Mango Juice 1L,Beverages,39.907364
+2026-01-22,P017,Lemon Soda 1.5L,Beverages,37.529617
+2026-01-22,P036,Garbage Bags Roll,Household,22.50806
+2026-01-22,P038,Glass Cleaner 500ml,Household,40.239918
+2026-01-22,P027,ORS Sachets,Pharmacy,36.900402
+2026-01-22,P018,Iced Coffee Can,Beverages,45.95626
+2026-01-22,P010,Tomato Ketchup 800g,Grocery,43.32079
+2026-01-22,P009,Spaghetti Pasta 500g,Grocery,31.20554
+2026-01-22,P008,Chickpeas 1kg,Grocery,26.482174
+2026-01-22,P007,Salt 800g,Grocery,65.57004
+2026-01-22,P006,Black Tea 430g,Grocery,46.03173
+2026-01-22,P005,Red Lentils 1kg,Grocery,66.03164
+2026-01-22,P004,Sugar 1kg,Grocery,66.105484
+2026-01-22,P003,Cooking Oil 3L,Grocery,56.21244
+2026-01-22,P020,Sports Drink 500ml,Beverages,31.191414
+2026-01-22,P021,Paracetamol 500mg Strip,Pharmacy,42.16639
+2026-01-22,P050,Sunscreen SPF50 100ml,Personal Care,39.670383
+2026-01-23,P047,Deodorant Spray 150ml,Personal Care,14.628898
+2026-01-23,P044,Hand Wash 500ml,Personal Care,35.70453
+2026-01-23,P049,Shaving Foam 200g,Personal Care,22.279284
+2026-01-23,P037,Kitchen Towel Roll,Household,14.574736
+2026-01-23,P039,Sponge Scrub Pack,Household,14.048899
+2026-01-23,P043,Toothbrush Medium,Personal Care,56.253464
+2026-01-23,P028,Digital Thermometer,Pharmacy,21.846373
+2026-01-23,P016,Mango Juice 1L,Beverages,48.436287
+2026-01-23,P017,Lemon Soda 1.5L,Beverages,44.92214
+2026-01-23,P036,Garbage Bags Roll,Household,26.096998
+2026-01-23,P020,Sports Drink 500ml,Beverages,36.542263
+2026-01-23,P027,ORS Sachets,Pharmacy,43.352436
+2026-01-23,P018,Iced Coffee Can,Beverages,52.582306
+2026-01-23,P010,Tomato Ketchup 800g,Grocery,50.191425
+2026-01-23,P009,Spaghetti Pasta 500g,Grocery,36.37443
+2026-01-23,P008,Chickpeas 1kg,Grocery,30.568113
+2026-01-23,P007,Salt 800g,Grocery,76.66272
+2026-01-23,P006,Black Tea 430g,Grocery,56.147476
+2026-01-23,P005,Red Lentils 1kg,Grocery,76.2682
+2026-01-23,P004,Sugar 1kg,Grocery,78.189224
+2026-01-23,P003,Cooking Oil 3L,Grocery,65.113335
+2026-01-23,P024,Antiseptic Liquid 250ml,Pharmacy,14.816984
+2026-01-23,P038,Glass Cleaner 500ml,Household,46.7553
+2026-01-23,P015,Green Tea Pack,Beverages,88.13287
+2026-01-23,P048,Hair Oil 200ml,Personal Care,16.577017
+2026-01-23,P001,Basmati Rice 5kg,Grocery,45.205315
+2026-01-23,P021,Paracetamol 500mg Strip,Pharmacy,49.22857
+2026-01-23,P025,Bandage Roll,Pharmacy,35.927753
+2026-01-23,P026,Hand Sanitizer 500ml,Pharmacy,72.01981
+2026-01-23,P046,Face Wash 100ml,Personal Care,42.47819
+2026-01-23,P045,Body Lotion 400ml,Personal Care,34.91529
+2026-01-23,P014,Energy Drink 250ml,Beverages,52.023605
+2026-01-23,P019,Milk 1L,Beverages,35.0152
+2026-01-23,P042,Toothpaste 150g,Personal Care,19.87229
+2026-01-23,P041,Shampoo 400ml,Personal Care,21.299618
+2026-01-23,P040,Air Freshener 300ml,Household,24.536953
+2026-01-23,P022,Cough Syrup 120ml,Pharmacy,14.014235
+2026-01-23,P013,Orange Juice 1L,Beverages,81.712524
+2026-01-23,P011,Mineral Water 1.5L,Beverages,64.468994
+2026-01-23,P035,Tissue Box 200 Pulls,Household,36.47822
+2026-01-23,P034,Toilet Cleaner 500ml,Household,28.311218
+2026-01-23,P033,Floor Cleaner 1L,Household,10.688178
+2026-01-23,P032,Laundry Detergent 2kg,Household,22.615078
+2026-01-23,P031,Dishwashing Liquid 750ml,Household,21.549097
+2026-01-23,P030,Pain Relief Gel,Pharmacy,21.456219
+2026-01-23,P029,Antacid Tablets,Pharmacy,28.657293
+2026-01-23,P023,Vitamin C Tablets,Pharmacy,17.495441
+2026-01-23,P002,Wheat Flour 10kg,Grocery,54.75197
+2026-01-23,P012,Cola Drink 1.5L,Beverages,75.62022
+2026-01-23,P050,Sunscreen SPF50 100ml,Personal Care,45.524326
+2026-01-24,P041,Shampoo 400ml,Personal Care,23.510387
+2026-01-24,P042,Toothpaste 150g,Personal Care,21.943054
+2026-01-24,P019,Milk 1L,Beverages,38.076233
+2026-01-24,P014,Energy Drink 250ml,Beverages,53.73035
+2026-01-24,P021,Paracetamol 500mg Strip,Pharmacy,53.529427
+2026-01-24,P046,Face Wash 100ml,Personal Care,47.777863
+2026-01-24,P026,Hand Sanitizer 500ml,Pharmacy,79.62263
+2026-01-24,P025,Bandage Roll,Pharmacy,39.174107
+2026-01-24,P045,Body Lotion 400ml,Personal Care,38.327515
+2026-01-24,P040,Air Freshener 300ml,Household,27.018354
+2026-01-24,P002,Wheat Flour 10kg,Grocery,57.94551
+2026-01-24,P013,Orange Juice 1L,Beverages,91.87629
+2026-01-24,P011,Mineral Water 1.5L,Beverages,70.62686
+2026-01-24,P035,Tissue Box 200 Pulls,Household,39.81928
+2026-01-24,P034,Toilet Cleaner 500ml,Household,30.569082
+2026-01-24,P033,Floor Cleaner 1L,Household,11.538505
+2026-01-24,P032,Laundry Detergent 2kg,Household,24.745937
+2026-01-24,P031,Dishwashing Liquid 750ml,Household,23.47519
+2026-01-24,P030,Pain Relief Gel,Pharmacy,24.221846
+2026-01-24,P029,Antacid Tablets,Pharmacy,31.325941
+2026-01-24,P023,Vitamin C Tablets,Pharmacy,16.601168
+2026-01-24,P001,Basmati Rice 5kg,Grocery,54.921436
+2026-01-24,P022,Cough Syrup 120ml,Pharmacy,15.180504
+2026-01-24,P048,Hair Oil 200ml,Personal Care,17.93992
+2026-01-24,P018,Iced Coffee Can,Beverages,58.438843
+2026-01-24,P038,Glass Cleaner 500ml,Household,52.456203
+2026-01-24,P012,Cola Drink 1.5L,Beverages,80.89421
+2026-01-24,P047,Deodorant Spray 150ml,Personal Care,15.632976
+2026-01-24,P044,Hand Wash 500ml,Personal Care,39.38928
+2026-01-24,P049,Shaving Foam 200g,Personal Care,24.190767
+2026-01-24,P037,Kitchen Towel Roll,Household,16.590887
+2026-01-24,P039,Sponge Scrub Pack,Household,15.337023
+2026-01-24,P043,Toothbrush Medium,Personal Care,62.767517
+2026-01-24,P028,Digital Thermometer,Pharmacy,23.792528
+2026-01-24,P016,Mango Juice 1L,Beverages,51.63529
+2026-01-24,P017,Lemon Soda 1.5L,Beverages,51.247482
+2026-01-24,P015,Green Tea Pack,Beverages,98.95739
+2026-01-24,P036,Garbage Bags Roll,Household,28.215471
+2026-01-24,P027,ORS Sachets,Pharmacy,49.630585
+2026-01-24,P010,Tomato Ketchup 800g,Grocery,54.995968
+2026-01-24,P009,Spaghetti Pasta 500g,Grocery,39.575397
+2026-01-24,P008,Chickpeas 1kg,Grocery,32.628586
+2026-01-24,P007,Salt 800g,Grocery,82.38479
+2026-01-24,P006,Black Tea 430g,Grocery,62.46723
+2026-01-24,P005,Red Lentils 1kg,Grocery,82.230156
+2026-01-24,P004,Sugar 1kg,Grocery,85.315636
+2026-01-24,P003,Cooking Oil 3L,Grocery,70.768616
+2026-01-24,P024,Antiseptic Liquid 250ml,Pharmacy,16.06894
+2026-01-24,P020,Sports Drink 500ml,Beverages,39.84112
+2026-01-24,P050,Sunscreen SPF50 100ml,Personal Care,49.551346
+2026-01-25,P016,Mango Juice 1L,Beverages,50.516563
+2026-01-25,P028,Digital Thermometer,Pharmacy,23.561749
+2026-01-25,P043,Toothbrush Medium,Personal Care,61.223583
+2026-01-25,P039,Sponge Scrub Pack,Household,14.673831
+2026-01-25,P012,Cola Drink 1.5L,Beverages,78.30664
+2026-01-25,P049,Shaving Foam 200g,Personal Care,23.688404
+2026-01-25,P044,Hand Wash 500ml,Personal Care,36.793823
+2026-01-25,P047,Deodorant Spray 150ml,Personal Care,15.586366
+2026-01-25,P037,Kitchen Towel Roll,Household,15.220121
+2026-01-25,P017,Lemon Soda 1.5L,Beverages,46.78787
+2026-01-25,P024,Antiseptic Liquid 250ml,Pharmacy,17.385813
+2026-01-25,P036,Garbage Bags Roll,Household,26.914091
+2026-01-25,P027,ORS Sachets,Pharmacy,47.317375
+2026-01-25,P010,Tomato Ketchup 800g,Grocery,53.145844
+2026-01-25,P009,Spaghetti Pasta 500g,Grocery,37.721176
+2026-01-25,P008,Chickpeas 1kg,Grocery,31.385036
+2026-01-25,P007,Salt 800g,Grocery,81.41508
+2026-01-25,P006,Black Tea 430g,Grocery,62.86933
+2026-01-25,P005,Red Lentils 1kg,Grocery,78.873215
+2026-01-25,P004,Sugar 1kg,Grocery,80.230095
+2026-01-25,P003,Cooking Oil 3L,Grocery,67.373474
+2026-01-25,P038,Glass Cleaner 500ml,Household,49.7231
+2026-01-25,P015,Green Tea Pack,Beverages,91.700905
+2026-01-25,P018,Iced Coffee Can,Beverages,60.81922
+2026-01-25,P011,Mineral Water 1.5L,Beverages,64.86356
+2026-01-25,P022,Cough Syrup 120ml,Pharmacy,14.713214
+2026-01-25,P020,Sports Drink 500ml,Beverages,37.039318
+2026-01-25,P041,Shampoo 400ml,Personal Care,23.261366
+2026-01-25,P042,Toothpaste 150g,Personal Care,21.42474
+2026-01-25,P019,Milk 1L,Beverages,38.09551
+2026-01-25,P014,Energy Drink 250ml,Beverages,53.921307
+2026-01-25,P021,Paracetamol 500mg Strip,Pharmacy,51.310444
+2026-01-25,P046,Face Wash 100ml,Personal Care,43.02048
+2026-01-25,P026,Hand Sanitizer 500ml,Pharmacy,76.924576
+2026-01-25,P025,Bandage Roll,Pharmacy,36.41214
+2026-01-25,P045,Body Lotion 400ml,Personal Care,37.176033
+2026-01-25,P048,Hair Oil 200ml,Personal Care,17.899721
+2026-01-25,P040,Air Freshener 300ml,Household,26.327045
+2026-01-25,P013,Orange Juice 1L,Beverages,89.24769
+2026-01-25,P035,Tissue Box 200 Pulls,Household,36.855457
+2026-01-25,P034,Toilet Cleaner 500ml,Household,29.573065
+2026-01-25,P033,Floor Cleaner 1L,Household,11.134377
+2026-01-25,P032,Laundry Detergent 2kg,Household,23.351906
+2026-01-25,P031,Dishwashing Liquid 750ml,Household,22.017265
+2026-01-25,P030,Pain Relief Gel,Pharmacy,23.629572
+2026-01-25,P029,Antacid Tablets,Pharmacy,29.967882
+2026-01-25,P023,Vitamin C Tablets,Pharmacy,17.042362
+2026-01-25,P001,Basmati Rice 5kg,Grocery,47.780674
+2026-01-25,P002,Wheat Flour 10kg,Grocery,57.11329
+2026-01-25,P050,Sunscreen SPF50 100ml,Personal Care,48.815536
+2026-01-26,P020,Sports Drink 500ml,Beverages,28.354418
+2026-01-26,P041,Shampoo 400ml,Personal Care,17.591217
+2026-01-26,P042,Toothpaste 150g,Personal Care,15.649715
+2026-01-26,P019,Milk 1L,Beverages,30.22093
+2026-01-26,P014,Energy Drink 250ml,Beverages,39.569557
+2026-01-26,P021,Paracetamol 500mg Strip,Pharmacy,38.73749
+2026-01-26,P046,Face Wash 100ml,Personal Care,33.34444
+2026-01-26,P026,Hand Sanitizer 500ml,Pharmacy,55.416603
+2026-01-26,P025,Bandage Roll,Pharmacy,27.223076
+2026-01-26,P045,Body Lotion 400ml,Personal Care,27.097807
+2026-01-26,P001,Basmati Rice 5kg,Grocery,37.362
+2026-01-26,P040,Air Freshener 300ml,Household,19.840443
+2026-01-26,P013,Orange Juice 1L,Beverages,64.23199
+2026-01-26,P035,Tissue Box 200 Pulls,Household,27.736504
+2026-01-26,P034,Toilet Cleaner 500ml,Household,21.849728
+2026-01-26,P033,Floor Cleaner 1L,Household,9.172929
+2026-01-26,P032,Laundry Detergent 2kg,Household,17.23094
+2026-01-26,P031,Dishwashing Liquid 750ml,Household,16.857231
+2026-01-26,P030,Pain Relief Gel,Pharmacy,17.765423
+2026-01-26,P029,Antacid Tablets,Pharmacy,21.996471
+2026-01-26,P023,Vitamin C Tablets,Pharmacy,13.615543
+2026-01-26,P022,Cough Syrup 120ml,Pharmacy,11.791196
+2026-01-26,P048,Hair Oil 200ml,Personal Care,13.635629
+2026-01-26,P011,Mineral Water 1.5L,Beverages,51.8145
+2026-01-26,P027,ORS Sachets,Pharmacy,34.919106
+2026-01-26,P015,Green Tea Pack,Beverages,66.4307
+2026-01-26,P002,Wheat Flour 10kg,Grocery,41.765404
+2026-01-26,P016,Mango Juice 1L,Beverages,37.625507
+2026-01-26,P028,Digital Thermometer,Pharmacy,17.656101
+2026-01-26,P043,Toothbrush Medium,Personal Care,44.946583
+2026-01-26,P039,Sponge Scrub Pack,Household,11.835592
+2026-01-26,P012,Cola Drink 1.5L,Beverages,60.469463
+2026-01-26,P049,Shaving Foam 200g,Personal Care,17.660732
+2026-01-26,P044,Hand Wash 500ml,Personal Care,27.706009
+2026-01-26,P047,Deodorant Spray 150ml,Personal Care,13.223524
+2026-01-26,P037,Kitchen Towel Roll,Household,12.228565
+2026-01-26,P018,Iced Coffee Can,Beverages,44.953796
+2026-01-26,P017,Lemon Soda 1.5L,Beverages,36.74305
+2026-01-26,P036,Garbage Bags Roll,Household,20.406761
+2026-01-26,P010,Tomato Ketchup 800g,Grocery,40.454964
+2026-01-26,P009,Spaghetti Pasta 500g,Grocery,28.490576
+2026-01-26,P008,Chickpeas 1kg,Grocery,23.874376
+2026-01-26,P007,Salt 800g,Grocery,60.531635
+2026-01-26,P006,Black Tea 430g,Grocery,46.854355
+2026-01-26,P005,Red Lentils 1kg,Grocery,58.881485
+2026-01-26,P004,Sugar 1kg,Grocery,59.99245
+2026-01-26,P003,Cooking Oil 3L,Grocery,50.417706
+2026-01-26,P038,Glass Cleaner 500ml,Household,37.459183
+2026-01-26,P024,Antiseptic Liquid 250ml,Pharmacy,13.411365
+2026-01-26,P050,Sunscreen SPF50 100ml,Personal Care,36.355556
+2026-01-27,P002,Wheat Flour 10kg,Grocery,40.649616
+2026-01-27,P016,Mango Juice 1L,Beverages,37.194004
+2026-01-27,P028,Digital Thermometer,Pharmacy,17.324223
+2026-01-27,P043,Toothbrush Medium,Personal Care,43.485603
+2026-01-27,P039,Sponge Scrub Pack,Household,11.862337
+2026-01-27,P012,Cola Drink 1.5L,Beverages,61.62523
+2026-01-27,P049,Shaving Foam 200g,Personal Care,17.305426
+2026-01-27,P044,Hand Wash 500ml,Personal Care,27.857094
+2026-01-27,P047,Deodorant Spray 150ml,Personal Care,12.060931
+2026-01-27,P037,Kitchen Towel Roll,Household,12.186372
+2026-01-27,P038,Glass Cleaner 500ml,Household,37.48351
+2026-01-27,P017,Lemon Soda 1.5L,Beverages,36.106243
+2026-01-27,P036,Garbage Bags Roll,Household,19.879435
+2026-01-27,P010,Tomato Ketchup 800g,Grocery,40.13241
+2026-01-27,P009,Spaghetti Pasta 500g,Grocery,28.696463
+2026-01-27,P008,Chickpeas 1kg,Grocery,23.76404
+2026-01-27,P007,Salt 800g,Grocery,60.871357
+2026-01-27,P006,Black Tea 430g,Grocery,46.448517
+2026-01-27,P005,Red Lentils 1kg,Grocery,57.97561
+2026-01-27,P004,Sugar 1kg,Grocery,60.75557
+2026-01-27,P003,Cooking Oil 3L,Grocery,51.180485
+2026-01-27,P015,Green Tea Pack,Beverages,67.423416
+2026-01-27,P018,Iced Coffee Can,Beverages,44.041836
+2026-01-27,P027,ORS Sachets,Pharmacy,34.000412
+2026-01-27,P013,Orange Juice 1L,Beverages,64.81604
+2026-01-27,P048,Hair Oil 200ml,Personal Care,13.749182
+2026-01-27,P024,Antiseptic Liquid 250ml,Pharmacy,13.601267
+2026-01-27,P020,Sports Drink 500ml,Beverages,27.760843
+2026-01-27,P041,Shampoo 400ml,Personal Care,17.533308
+2026-01-27,P042,Toothpaste 150g,Personal Care,15.368894
+2026-01-27,P019,Milk 1L,Beverages,29.966467
+2026-01-27,P014,Energy Drink 250ml,Beverages,39.611713
+2026-01-27,P021,Paracetamol 500mg Strip,Pharmacy,37.846706
+2026-01-27,P046,Face Wash 100ml,Personal Care,34.163177
+2026-01-27,P026,Hand Sanitizer 500ml,Pharmacy,54.995888
+2026-01-27,P025,Bandage Roll,Pharmacy,27.366678
+2026-01-27,P011,Mineral Water 1.5L,Beverages,50.717716
+2026-01-27,P045,Body Lotion 400ml,Personal Care,27.364141
+2026-01-27,P040,Air Freshener 300ml,Household,19.559483
+2026-01-27,P035,Tissue Box 200 Pulls,Household,27.755959
+2026-01-27,P034,Toilet Cleaner 500ml,Household,21.627766
+2026-01-27,P033,Floor Cleaner 1L,Household,9.155596
+2026-01-27,P032,Laundry Detergent 2kg,Household,17.410206
+2026-01-27,P031,Dishwashing Liquid 750ml,Household,16.533367
+2026-01-27,P030,Pain Relief Gel,Pharmacy,17.21794
+2026-01-27,P029,Antacid Tablets,Pharmacy,21.961246
+2026-01-27,P023,Vitamin C Tablets,Pharmacy,14.288443
+2026-01-27,P022,Cough Syrup 120ml,Pharmacy,11.875404
+2026-01-27,P001,Basmati Rice 5kg,Grocery,36.49831
+2026-01-27,P050,Sunscreen SPF50 100ml,Personal Care,34.959522
+2026-01-28,P024,Antiseptic Liquid 250ml,Pharmacy,13.839988
+2026-01-28,P020,Sports Drink 500ml,Beverages,29.414082
+2026-01-28,P041,Shampoo 400ml,Personal Care,17.775272
+2026-01-28,P042,Toothpaste 150g,Personal Care,15.790481
+2026-01-28,P019,Milk 1L,Beverages,31.496962
+2026-01-28,P014,Energy Drink 250ml,Beverages,41.7543
+2026-01-28,P021,Paracetamol 500mg Strip,Pharmacy,39.9305
+2026-01-28,P046,Face Wash 100ml,Personal Care,36.010468
+2026-01-28,P026,Hand Sanitizer 500ml,Pharmacy,58.415886
+2026-01-28,P025,Bandage Roll,Pharmacy,28.588102
+2026-01-28,P022,Cough Syrup 120ml,Pharmacy,12.1202755
+2026-01-28,P045,Body Lotion 400ml,Personal Care,28.45063
+2026-01-28,P040,Air Freshener 300ml,Household,19.992321
+2026-01-28,P035,Tissue Box 200 Pulls,Household,28.799917
+2026-01-28,P034,Toilet Cleaner 500ml,Household,22.458193
+2026-01-28,P033,Floor Cleaner 1L,Household,9.310952
+2026-01-28,P032,Laundry Detergent 2kg,Household,18.50027
+2026-01-28,P031,Dishwashing Liquid 750ml,Household,16.750544
+2026-01-28,P030,Pain Relief Gel,Pharmacy,18.10669
+2026-01-28,P029,Antacid Tablets,Pharmacy,23.319103
+2026-01-28,P023,Vitamin C Tablets,Pharmacy,14.747041
+2026-01-28,P048,Hair Oil 200ml,Personal Care,14.058746
+2026-01-28,P011,Mineral Water 1.5L,Beverages,52.63879
+2026-01-28,P013,Orange Juice 1L,Beverages,69.93003
+2026-01-28,P036,Garbage Bags Roll,Household,20.712145
+2026-01-28,P018,Iced Coffee Can,Beverages,47.885147
+2026-01-28,P001,Basmati Rice 5kg,Grocery,35.168236
+2026-01-28,P002,Wheat Flour 10kg,Grocery,43.554127
+2026-01-28,P016,Mango Juice 1L,Beverages,38.326015
+2026-01-28,P028,Digital Thermometer,Pharmacy,18.117905
+2026-01-28,P043,Toothbrush Medium,Personal Care,47.12044
+2026-01-28,P039,Sponge Scrub Pack,Household,12.129934
+2026-01-28,P012,Cola Drink 1.5L,Beverages,66.12204
+2026-01-28,P049,Shaving Foam 200g,Personal Care,18.010983
+2026-01-28,P044,Hand Wash 500ml,Personal Care,29.106539
+2026-01-28,P047,Deodorant Spray 150ml,Personal Care,12.193998
+2026-01-28,P027,ORS Sachets,Pharmacy,35.96187
+2026-01-28,P037,Kitchen Towel Roll,Household,12.470516
+2026-01-28,P017,Lemon Soda 1.5L,Beverages,37.534565
+2026-01-28,P010,Tomato Ketchup 800g,Grocery,43.061394
+2026-01-28,P009,Spaghetti Pasta 500g,Grocery,30.01867
+2026-01-28,P008,Chickpeas 1kg,Grocery,24.805273
+2026-01-28,P007,Salt 800g,Grocery,64.23303
+2026-01-28,P006,Black Tea 430g,Grocery,47.67871
+2026-01-28,P005,Red Lentils 1kg,Grocery,59.707092
+2026-01-28,P004,Sugar 1kg,Grocery,66.60585
+2026-01-28,P003,Cooking Oil 3L,Grocery,51.36107
+2026-01-28,P015,Green Tea Pack,Beverages,70.48038
+2026-01-28,P038,Glass Cleaner 500ml,Household,37.570137
+2026-01-28,P050,Sunscreen SPF50 100ml,Personal Care,36.947006
+2026-01-29,P044,Hand Wash 500ml,Personal Care,31.067825
+2026-01-29,P049,Shaving Foam 200g,Personal Care,19.12293
+2026-01-29,P012,Cola Drink 1.5L,Beverages,67.15031
+2026-01-29,P039,Sponge Scrub Pack,Household,12.3896055
+2026-01-29,P001,Basmati Rice 5kg,Grocery,36.24682
+2026-01-29,P028,Digital Thermometer,Pharmacy,19.204628
+2026-01-29,P016,Mango Juice 1L,Beverages,40.60258
+2026-01-29,P002,Wheat Flour 10kg,Grocery,44.111446
+2026-01-29,P043,Toothbrush Medium,Personal Care,48.060543
+2026-01-29,P047,Deodorant Spray 150ml,Personal Care,11.264639
+2026-01-29,P015,Green Tea Pack,Beverages,71.19797
+2026-01-29,P037,Kitchen Towel Roll,Household,12.713238
+2026-01-29,P017,Lemon Soda 1.5L,Beverages,40.198723
+2026-01-29,P010,Tomato Ketchup 800g,Grocery,44.03956
+2026-01-29,P009,Spaghetti Pasta 500g,Grocery,32.008347
+2026-01-29,P008,Chickpeas 1kg,Grocery,25.88372
+2026-01-29,P007,Salt 800g,Grocery,67.071045
+2026-01-29,P006,Black Tea 430g,Grocery,49.023903
+2026-01-29,P005,Red Lentils 1kg,Grocery,66.35112
+2026-01-29,P004,Sugar 1kg,Grocery,68.002754
+2026-01-29,P003,Cooking Oil 3L,Grocery,53.881737
+2026-01-29,P018,Iced Coffee Can,Beverages,46.458187
+2026-01-29,P027,ORS Sachets,Pharmacy,37.52687
+2026-01-29,P036,Garbage Bags Roll,Household,22.284777
+2026-01-29,P040,Air Freshener 300ml,Household,21.42427
+2026-01-29,P011,Mineral Water 1.5L,Beverages,55.847805
+2026-01-29,P038,Glass Cleaner 500ml,Household,38.974304
+2026-01-29,P024,Antiseptic Liquid 250ml,Pharmacy,14.244313
+2026-01-29,P020,Sports Drink 500ml,Beverages,31.485857
+2026-01-29,P041,Shampoo 400ml,Personal Care,18.401245
+2026-01-29,P042,Toothpaste 150g,Personal Care,16.742493
+2026-01-29,P019,Milk 1L,Beverages,33.51124
+2026-01-29,P014,Energy Drink 250ml,Beverages,42.446777
+2026-01-29,P021,Paracetamol 500mg Strip,Pharmacy,41.10013
+2026-01-29,P046,Face Wash 100ml,Personal Care,38.07585
+2026-01-29,P026,Hand Sanitizer 500ml,Pharmacy,59.184765
+2026-01-29,P013,Orange Juice 1L,Beverages,71.131424
+2026-01-29,P025,Bandage Roll,Pharmacy,29.852686
+2026-01-29,P045,Body Lotion 400ml,Personal Care,30.255182
+2026-01-29,P035,Tissue Box 200 Pulls,Household,30.672363
+2026-01-29,P034,Toilet Cleaner 500ml,Household,24.120983
+2026-01-29,P033,Floor Cleaner 1L,Household,9.489887
+2026-01-29,P032,Laundry Detergent 2kg,Household,19.376408
+2026-01-29,P031,Dishwashing Liquid 750ml,Household,17.770172
+2026-01-29,P030,Pain Relief Gel,Pharmacy,19.19658
+2026-01-29,P029,Antacid Tablets,Pharmacy,24.247528
+2026-01-29,P023,Vitamin C Tablets,Pharmacy,15.1751375
+2026-01-29,P048,Hair Oil 200ml,Personal Care,14.636553
+2026-01-29,P022,Cough Syrup 120ml,Pharmacy,12.367518
+2026-01-29,P050,Sunscreen SPF50 100ml,Personal Care,38.94098
+2026-01-30,P046,Face Wash 100ml,Personal Care,44.55387
+2026-01-30,P021,Paracetamol 500mg Strip,Pharmacy,48.779564
+2026-01-30,P014,Energy Drink 250ml,Beverages,49.21796
+2026-01-30,P019,Milk 1L,Beverages,39.595074
+2026-01-30,P038,Glass Cleaner 500ml,Household,45.91461
+2026-01-30,P041,Shampoo 400ml,Personal Care,21.30041
+2026-01-30,P020,Sports Drink 500ml,Beverages,36.505653
+2026-01-30,P024,Antiseptic Liquid 250ml,Pharmacy,16.420101
+2026-01-30,P042,Toothpaste 150g,Personal Care,19.969387
+2026-01-30,P026,Hand Sanitizer 500ml,Pharmacy,68.607025
+2026-01-30,P048,Hair Oil 200ml,Personal Care,17.022854
+2026-01-30,P025,Bandage Roll,Pharmacy,35.077026
+2026-01-30,P045,Body Lotion 400ml,Personal Care,34.92036
+2026-01-30,P035,Tissue Box 200 Pulls,Household,35.254383
+2026-01-30,P034,Toilet Cleaner 500ml,Household,28.064884
+2026-01-30,P033,Floor Cleaner 1L,Household,10.660344
+2026-01-30,P032,Laundry Detergent 2kg,Household,22.408638
+2026-01-30,P031,Dishwashing Liquid 750ml,Household,20.626345
+2026-01-30,P030,Pain Relief Gel,Pharmacy,22.393578
+2026-01-30,P029,Antacid Tablets,Pharmacy,28.442863
+2026-01-30,P023,Vitamin C Tablets,Pharmacy,17.653866
+2026-01-30,P011,Mineral Water 1.5L,Beverages,63.711834
+2026-01-30,P013,Orange Juice 1L,Beverages,83.30823
+2026-01-30,P040,Air Freshener 300ml,Household,25.229261
+2026-01-30,P017,Lemon Soda 1.5L,Beverages,46.96041
+2026-01-30,P027,ORS Sachets,Pharmacy,43.520733
+2026-01-30,P022,Cough Syrup 120ml,Pharmacy,14.105008
+2026-01-30,P044,Hand Wash 500ml,Personal Care,35.791557
+2026-01-30,P049,Shaving Foam 200g,Personal Care,22.008936
+2026-01-30,P012,Cola Drink 1.5L,Beverages,75.5069
+2026-01-30,P039,Sponge Scrub Pack,Household,14.127099
+2026-01-30,P001,Basmati Rice 5kg,Grocery,41.43882
+2026-01-30,P028,Digital Thermometer,Pharmacy,22.16905
+2026-01-30,P016,Mango Juice 1L,Beverages,47.56606
+2026-01-30,P002,Wheat Flour 10kg,Grocery,52.782383
+2026-01-30,P043,Toothbrush Medium,Personal Care,56.1835
+2026-01-30,P036,Garbage Bags Roll,Household,26.06357
+2026-01-30,P047,Deodorant Spray 150ml,Personal Care,11.408713
+2026-01-30,P037,Kitchen Towel Roll,Household,14.50189
+2026-01-30,P010,Tomato Ketchup 800g,Grocery,51.209557
+2026-01-30,P009,Spaghetti Pasta 500g,Grocery,37.156742
+2026-01-30,P008,Chickpeas 1kg,Grocery,30.436506
+2026-01-30,P007,Salt 800g,Grocery,76.08756
+2026-01-30,P006,Black Tea 430g,Grocery,58.47229
+2026-01-30,P005,Red Lentils 1kg,Grocery,76.35995
+2026-01-30,P004,Sugar 1kg,Grocery,79.1049
+2026-01-30,P003,Cooking Oil 3L,Grocery,63.54051
+2026-01-30,P018,Iced Coffee Can,Beverages,53.9891
+2026-01-30,P015,Green Tea Pack,Beverages,86.984566
+2026-01-30,P050,Sunscreen SPF50 100ml,Personal Care,45.265625
