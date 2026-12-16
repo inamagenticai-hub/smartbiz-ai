@@ -1,0 +1,5 @@
+Baseline,MAE,RMSE,MAPE_%,WAPE_%,R2,Bias
+Naive: same as yesterday,15.378,25.514,52.912,40.732,0.371,0.016
+Seasonal naive: same weekday last week,17.713,28.286,53.342,46.918,0.226,-0.16
+Average of last 7 days,15.197,24.59,43.251,40.255,0.415,-0.095
+Average of last 28 days,14.398,23.168,40.214,38.137,0.481,-0.574
