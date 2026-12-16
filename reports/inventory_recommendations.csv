@@ -1,0 +1,51 @@
+Product_ID,Product_Name,Category,Supplier,Lead_Time_Days,Current_Reorder_Level,Inventory_Cost,Current_Stock,Avg_Daily_Demand,Demand_Std,Lead_Time_Demand,Safety_Stock,Reorder_Point,Target_Stock_Level,Days_of_Cover,Status,Recommended_Order_Qty,Stock_Value,Order_Cost,Inventory_Turnover_Annual
+P001,Basmati Rice 5kg,Grocery,Greenfield Foods Ltd,5,191,817.85,35,62.14,47.96,310.71,176.95,487.67,1357.67,0.56,Critical,1323,28624.75,1082015.55,200.2
+P002,Wheat Flour 10kg,Grocery,City Mart Distributors,4,198,313.87,22,49.43,18.82,197.71,62.1,259.82,951.82,0.45,Critical,930,6905.14,291899.1,75.2
+P003,Cooking Oil 3L,Grocery,Metro Wholesale Traders,6,330,495.89,147,59.36,27.68,356.14,111.87,468.02,1299.02,2.48,Critical,1153,72895.83,571761.17,83.18
+P004,Sugar 1kg,Grocery,City Mart Distributors,3,118,1751.92,54,57.11,31.98,171.32,91.38,262.71,1062.21,0.95,Critical,1009,94603.68,1767687.28,122.36
+P005,Red Lentils 1kg,Grocery,Metro Wholesale Traders,5,449,1272.24,1519,64.43,22.97,322.14,84.77,406.91,1308.91,23.58,OK,0,1932532.56,0.0,24.2
+P006,Black Tea 430g,Grocery,City Mart Distributors,2,102,308.15,0,51.39,16.18,102.79,37.76,140.55,860.05,0.0,Stockout,861,0.0,265317.15,71.87
+P007,Salt 800g,Grocery,Metro Wholesale Traders,7,672,622.54,1286,61.61,18.29,431.25,79.83,511.08,1373.58,20.87,OK,0,800586.44,0.0,17.26
+P008,Chickpeas 1kg,Grocery,Metro Wholesale Traders,5,72,436.54,0,23.29,14.66,116.43,54.07,170.5,496.5,0.0,Stockout,497,0.0,216960.38,165.0
+P009,Spaghetti Pasta 500g,Grocery,Metro Wholesale Traders,6,200,1114.52,330,30.89,11.32,185.36,45.74,231.1,663.6,10.68,OK,0,367791.6,0.0,68.0
+P010,Tomato Ketchup 800g,Grocery,Greenfield Foods Ltd,5,274,1183.81,387,45.04,18.73,225.18,69.12,294.3,924.8,8.59,OK,0,458134.47,0.0,49.76
+P011,Mineral Water 1.5L,Beverages,Prime Supply House,6,562,150.68,460,80.75,24.73,484.5,99.96,584.46,1714.96,5.7,Critical,1255,69312.8,189103.4,43.19
+P012,Cola Drink 1.5L,Beverages,Metro Wholesale Traders,6,287,200.22,83,55.43,41.15,332.57,166.32,498.89,1274.89,1.5,Critical,1192,16618.26,238662.24,122.84
+P013,Orange Juice 1L,Beverages,Metro Wholesale Traders,5,421,69.86,913,62.86,18.67,314.29,68.89,383.18,1263.18,14.52,OK,0,63782.18,0.0,49.57
+P014,Energy Drink 250ml,Beverages,Metro Wholesale Traders,7,419,176.11,623,49.64,12.75,347.5,55.65,403.15,1098.15,12.55,OK,0,109716.53,0.0,42.44
+P015,Green Tea Pack,Beverages,Metro Wholesale Traders,5,263,303.67,448,67.21,51.83,336.07,191.23,527.3,1468.3,6.67,Reorder now,1021,136044.16,310047.07,138.29
+P016,Mango Juice 1L,Beverages,Sunrise Imports,13,676,184.55,265,41.75,14.43,542.75,85.83,628.58,1213.08,6.35,Critical,949,48905.75,175137.95,39.7
+P017,Lemon Soda 1.5L,Beverages,Prime Supply House,6,376,218.03,298,35.07,12.23,210.43,49.42,259.85,750.85,8.5,OK,0,64972.94,0.0,18.49
+P018,Iced Coffee Can,Beverages,Sunrise Imports,12,948,207.92,946,49.21,22.07,590.57,126.17,716.74,1405.74,19.22,OK,0,196692.32,0.0,32.65
+P019,Milk 1L,Beverages,Sunrise Imports,11,439,84.28,347,38.82,15.24,427.04,83.42,510.46,1053.96,8.94,Critical,707,29245.16,59585.96,56.34
+P020,Sports Drink 500ml,Beverages,Metro Wholesale Traders,6,284,212.04,241,28.71,10.06,172.29,40.64,212.93,614.93,8.39,OK,0,51101.64,0.0,18.51
+P021,Paracetamol 500mg Strip,Pharmacy,Crescent Pharma Supplies,5,248,356.22,0,50.86,24.22,254.29,89.36,343.65,1055.65,0.0,Stockout,1056,0.0,376168.32,71.09
+P022,Cough Syrup 120ml,Pharmacy,Alpha Distribution Co,9,173,348.34,397,13.46,4.83,121.18,23.92,145.1,333.6,29.49,OK,0,138290.98,0.0,18.95
+P023,Vitamin C Tablets,Pharmacy,Crescent Pharma Supplies,4,52,500.1,0,15.86,14.49,63.43,47.82,111.25,333.25,0.0,Stockout,334,0.0,167033.4,166.37
+P024,Antiseptic Liquid 250ml,Pharmacy,Alpha Distribution Co,10,145,179.83,107,12.89,10.92,128.93,56.96,185.89,366.39,8.3,Critical,260,19241.81,46755.8,97.24
+P025,Bandage Roll,Pharmacy,Alpha Distribution Co,8,195,634.64,0,28.25,14.61,226.0,68.18,294.18,689.68,0.0,Stockout,690,0.0,437901.6,103.59
+P026,Hand Sanitizer 500ml,Pharmacy,Alpha Distribution Co,8,573,336.43,1067,76.0,33.08,608.0,154.37,762.37,1826.37,14.04,OK,0,358970.81,0.0,31.98
+P027,ORS Sachets,Pharmacy,Crescent Pharma Supplies,5,117,235.66,36,32.21,24.85,161.07,91.7,252.77,703.77,1.12,Critical,668,8483.76,157420.88,153.63
+P028,Digital Thermometer,Pharmacy,Crescent Pharma Supplies,4,90,697.39,185,20.82,7.95,83.29,26.24,109.53,401.03,8.89,OK,0,129017.15,0.0,64.82
+P029,Antacid Tablets,Pharmacy,Crescent Pharma Supplies,5,104,646.85,17,26.0,11.6,130.0,42.81,172.81,536.81,0.65,Critical,520,10996.45,336362.0,95.65
+P030,Pain Relief Gel,Pharmacy,Crescent Pharma Supplies,4,88,41.68,157,19.79,10.82,79.14,35.72,114.86,391.86,7.94,OK,0,6543.76,0.0,74.38
+P031,Dishwashing Liquid 750ml,Household,City Mart Distributors,4,90,737.53,369,20.07,6.55,80.29,21.63,101.91,382.91,18.38,OK,0,272148.57,0.0,27.33
+P032,Laundry Detergent 2kg,Household,National Trade Link,13,284,1081.51,0,21.54,10.98,279.96,65.33,345.29,646.79,0.0,Stockout,647,0.0,699736.97,80.87
+P033,Floor Cleaner 1L,Household,National Trade Link,13,145,1108.94,0,10.32,4.1,134.18,24.4,158.58,303.08,0.0,Stockout,304,0.0,337117.76,46.99
+P034,Toilet Cleaner 500ml,Household,City Mart Distributors,3,115,1192.18,731,27.86,11.08,83.57,31.66,115.23,505.23,26.24,OK,0,871483.58,0.0,22.07
+P035,Tissue Box 200 Pulls,Household,City Mart Distributors,2,37,185.78,135,30.89,17.95,61.79,41.88,103.67,536.17,4.37,OK,0,25080.3,0.0,151.75
+P036,Garbage Bags Roll,Household,City Mart Distributors,4,89,721.37,166,27.11,13.77,108.43,45.43,153.86,533.36,6.12,OK,0,119747.42,0.0,85.7
+P037,Kitchen Towel Roll,Household,Prime Supply House,7,65,367.63,34,10.14,9.09,71.0,39.67,110.67,252.67,3.35,Critical,219,12499.42,80510.97,129.43
+P038,Glass Cleaner 500ml,Household,National Trade Link,14,476,219.82,0,38.54,14.94,539.5,92.21,631.71,1171.21,0.0,Stockout,1172,0.0,257629.04,86.52
+P039,Sponge Scrub Pack,Household,Prime Supply House,6,83,223.16,102,12.71,5.24,76.29,21.17,97.46,275.46,8.02,OK,0,22762.32,0.0,53.21
+P040,Air Freshener 300ml,Household,National Trade Link,14,304,816.79,144,20.79,15.26,291.0,94.23,385.23,676.23,6.93,Critical,533,117617.76,435349.07,88.85
+P041,Shampoo 400ml,Personal Care,Sunrise Imports,11,228,232.49,108,20.04,9.53,220.39,52.18,272.57,553.07,5.39,Critical,446,25108.92,103690.54,67.92
+P042,Toothpaste 150g,Personal Care,Alpha Distribution Co,9,204,451.02,57,22.0,9.45,198.0,46.76,244.76,552.76,2.59,Critical,496,25708.14,223705.92,30.46
+P043,Toothbrush Medium,Personal Care,National Trade Link,15,932,839.68,1545,64.75,19.63,971.25,125.43,1096.68,2003.18,23.86,OK,0,1297305.6,0.0,27.46
+P044,Hand Wash 500ml,Personal Care,National Trade Link,13,535,502.84,272,31.46,8.71,409.04,51.8,460.84,901.34,8.64,Critical,630,136772.48,316789.2,19.69
+P045,Body Lotion 400ml,Personal Care,Alpha Distribution Co,8,229,185.57,127,28.46,16.37,227.71,76.42,304.13,702.63,4.46,Critical,576,23567.39,106888.32,85.34
+P046,Face Wash 100ml,Personal Care,National Trade Link,13,459,419.79,342,35.5,18.59,461.5,110.58,572.08,1069.08,9.63,Critical,728,143568.18,305607.12,76.42
+P047,Deodorant Spray 150ml,Personal Care,National Trade Link,13,285,538.13,59,30.68,23.64,398.82,140.61,539.43,968.93,1.92,Critical,910,31749.67,489698.3,158.71
+P048,Hair Oil 200ml,Personal Care,Alpha Distribution Co,8,85,711.86,29,12.21,8.75,97.71,40.83,138.55,309.55,2.37,Critical,281,20643.94,200032.66,111.27
+P049,Shaving Foam 200g,Personal Care,Sunrise Imports,11,240,606.08,130,21.46,6.47,236.11,35.42,271.52,572.02,6.06,Critical,443,78790.4,268493.44,27.52
+P050,Sunscreen SPF50 100ml,Personal Care,Sunrise Imports,12,646,664.09,905,43.89,13.06,526.71,74.66,601.37,1215.87,20.62,OK,0,601001.45,0.0,21.2
