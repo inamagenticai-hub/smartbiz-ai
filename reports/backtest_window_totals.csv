@@ -1,0 +1,4 @@
+Window_Days,Windows,ML_WAPE_%,Baseline_WAPE_%,ML_Bias_%,Baseline_Bias_%
+7,1100,20.28,16.65,1.39,0.5
+14,1100,17.64,13.36,1.37,0.62
+30,1100,16.6,10.87,1.6,1.39
