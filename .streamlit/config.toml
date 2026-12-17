@@ -6,6 +6,11 @@ secondaryBackgroundColor = "#eef2f7"
 textColor = "#0f172a"
 font = "sans serif"
 
+[theme.sidebar]
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e2e8f0"
+
 [server]
 headless = true
 
