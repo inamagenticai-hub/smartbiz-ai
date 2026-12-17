@@ -30,17 +30,38 @@ html, body, [class*="css"], .stApp { font-family: 'Inter', sans-serif; }
 /* Sidebar */
 section[data-testid="stSidebar"] { background: #0f172a; }
 section[data-testid="stSidebar"] * { color: #e2e8f0; }
-section[data-testid="stSidebar"] .stDateInput input { color: #f8fafc !important; }
-section[data-testid="stSidebar"] .stDateInput div[data-baseweb="input"],
-section[data-testid="stSidebar"] .stDateInput div[data-baseweb="base-input"] {
-    background: #1e293b !important;
-}
 section[data-testid="stSidebar"] hr { border-color: #1e293b; }
-section[data-testid="stSidebar"] .stMultiSelect div[data-baseweb="select"] > div,
-section[data-testid="stSidebar"] .stDateInput div[data-baseweb="input"] {
-    background: #1e293b; border-color: #334155;
-}
 section[data-testid="stSidebar"] [data-baseweb="tag"] { background: #2563eb; }
+
+/* Inputs in the main area: white box, dark readable text */
+[data-testid="stMain"] div[data-baseweb="input"],
+[data-testid="stMain"] div[data-baseweb="base-input"],
+[data-testid="stMain"] div[data-baseweb="select"] > div {
+    background: #ffffff !important; border-color: #cbd5e1 !important;
+}
+[data-testid="stMain"] input, [data-testid="stMain"] textarea,
+[data-testid="stMain"] div[data-baseweb="select"] * {
+    color: #0f172a !important; -webkit-text-fill-color: #0f172a !important;
+}
+[data-testid="stMain"] input::placeholder {
+    color: #94a3b8 !important; -webkit-text-fill-color: #94a3b8 !important;
+}
+
+/* Inputs in the dark sidebar: dark box, light readable text */
+section[data-testid="stSidebar"] div[data-baseweb="select"] > div,
+section[data-testid="stSidebar"] div[data-baseweb="input"],
+section[data-testid="stSidebar"] div[data-baseweb="base-input"] {
+    background: #1e293b !important; border-color: #334155 !important;
+}
+section[data-testid="stSidebar"] input {
+    color: #f8fafc !important; -webkit-text-fill-color: #f8fafc !important;
+}
+section[data-testid="stSidebar"] input::placeholder {
+    color: #94a3b8 !important; -webkit-text-fill-color: #94a3b8 !important;
+}
+
+/* Dropdown lists (they open outside the page, so style them separately) */
+div[data-baseweb="popover"] li, div[data-baseweb="popover"] div { color: #0f172a; }
 
 /* Page header */
 .page-title { font-size: 1.7rem; font-weight: 700; color: #0f172a; margin: 0; }
