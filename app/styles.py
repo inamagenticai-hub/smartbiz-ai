@@ -83,6 +83,55 @@ def render_brand():
 
 
 def page_header(title, subtitle):
-    """Render a page header with title and subtitle."""
-    st.markdown(f'<h1 class="page-title">{title}</h1>', unsafe_allow_html=True)
-    st.markdown(f'<p class="page-sub">{subtitle}</p>', unsafe_allow_html=True)
+    st.markdown(f'<p class="page-title">{title}</p><p class="page-sub">{subtitle}</p>',
+                unsafe_allow_html=True)
+
+
+def section(title):
+    st.markdown(f'<p class="section-title">{title}</p>', unsafe_allow_html=True)
+
+
+def kpi_card(label, value, note="", accent=PRIMARY):
+    st.markdown(
+        f'<div class="kpi-card" style="--accent:{accent}">'
+        f'<div class="kpi-label">{label}</div>'
+        f'<div class="kpi-value">{value}</div>'
+        f'<div class="kpi-note">{note}&nbsp;</div></div>',
+        unsafe_allow_html=True,
+    )
+
+
+def info_box(text):
+    st.markdown(f'<div class="info-box">{text}</div>', unsafe_allow_html=True)
+
+
+def warn_box(text):
+    st.markdown(f'<div class="warn-box">{text}</div>', unsafe_allow_html=True)
+
+
+def empty_state(title, message):
+    st.markdown(f'<div class="empty-box"><h3>{title}</h3><p>{message}</p></div>',
+                unsafe_allow_html=True)
+
+
+def style_figure(fig, height=380):
+    """Apply a consistent clean look to a Plotly figure."""
+    fig.update_layout(
+        height=height, margin=dict(l=10, r=10, t=40, b=10),
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#ffffff",
+        font=dict(family="Inter, sans-serif", color="#334155"),
+        legend=dict(orientation="h", y=-0.2),
+        colorway=CHART_COLORS,
+    )
+    fig.update_xaxes(gridcolor="#eef2f7")
+    fig.update_yaxes(gridcolor="#eef2f7")
+    return fig
+
+
+def money(value):
+    """Compact number format, e.g. 828.8M, 39.7K."""
+    value = float(value)
+    for limit, suffix in ((1e9, "B"), (1e6, "M"), (1e3, "K")):
+        if abs(value) >= limit:
+            return f"{value / limit:,.1f}{suffix}"
+    return f"{value:,.0f}"
