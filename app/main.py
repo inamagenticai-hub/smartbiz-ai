@@ -21,10 +21,7 @@ from app import styles
 from src.services import analytics_service as svc
 
 styles.apply_style()
-
-st.sidebar.markdown('<div class="brand">📦 SmartBiz AI</div>'
-                    '<div class="brand-sub">Smart Inventory & Demand Forecasting</div>',
-                    unsafe_allow_html=True)
+styles.render_brand()
 
 if not svc.database_ready():
     styles.empty_state(
@@ -37,6 +34,7 @@ if not svc.database_ready():
 pages = [
     st.Page("pages/executive_dashboard.py", title="Executive Dashboard", icon="📊", default=True),
     st.Page("pages/sales_analysis.py", title="Sales Analysis", icon="📈"),
+    st.Page("pages/demand_forecasting.py", title="Demand Forecasting", icon="🔮"),
 ]
 navigation = st.navigation(pages)
 st.sidebar.divider()
