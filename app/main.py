@@ -36,6 +36,7 @@ if not svc.database_ready():
 
 pages = [
     st.Page("pages/executive_dashboard.py", title="Executive Dashboard", icon="📊", default=True),
+    st.Page("pages/sales_analysis.py", title="Sales Analysis", icon="📈"),
 ]
 navigation = st.navigation(pages)
 st.sidebar.divider()
