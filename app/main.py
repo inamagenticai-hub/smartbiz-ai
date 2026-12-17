@@ -22,7 +22,7 @@ from src.services import analytics_service as svc
 
 styles.apply_style()
 styles.render_brand()
-
+styles.page_header("SmartBiz AI", "Executive Dashboard")
 if not svc.database_ready():
     styles.empty_state(
         "Database not found",

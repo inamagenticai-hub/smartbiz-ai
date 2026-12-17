@@ -83,3 +83,6 @@ def render_brand():
 
 
 def page_header(title, subtitle):
+    """Render a page header with title and subtitle."""
+    st.markdown(f'<h1 class="page-title">{title}</h1>', unsafe_allow_html=True)
+    st.markdown(f'<p class="page-sub">{subtitle}</p>', unsafe_allow_html=True)
