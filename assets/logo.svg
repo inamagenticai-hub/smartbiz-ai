@@ -2,6 +2,6 @@
   <rect x="2" y="6" width="36" height="36" rx="9" fill="#2563eb"/>
   <path d="M12 20 L20 15 L28 20 L28 30 L20 35 L12 30 Z" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
   <path d="M12 20 L20 25 L28 20 M20 25 V35" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
-  <text x="48" y="25" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">SmartBiz AI</text>
-  <text x="48" y="40" font-family="Inter, Arial, sans-serif" font-size="10" fill="#94a3b8">Inventory &amp; Demand Forecasting</text>
+  <text x="48" y="25" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a">SmartBiz AI</text>
+  <text x="48" y="40" font-family="Inter, Arial, sans-serif" font-size="10" fill="#475569">Inventory &amp; Demand Forecasting</text>
 </svg>
