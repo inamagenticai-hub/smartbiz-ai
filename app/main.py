@@ -35,6 +35,7 @@ pages = [
     st.Page("pages/executive_dashboard.py", title="Executive Dashboard", icon="📊", default=True),
     st.Page("pages/sales_analysis.py", title="Sales Analysis", icon="📈"),
     st.Page("pages/demand_forecasting.py", title="Demand Forecasting", icon="🔮"),
+    st.Page("pages/inventory_monitoring.py", title="Inventory Monitoring", icon="📦"),
 ]
 navigation = st.navigation(pages)
 st.sidebar.divider()
